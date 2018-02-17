@@ -24,6 +24,7 @@ In order to flash the router you need a serial connection to it. This is not sta
 3.3. [AdvancedTomato](https://advancedtomato.com/downloads/router/dir868l)  
   
 4. HowTo flash D-Link 868L  
-4.1. [DD-WRT TFTP Flashing](https://www.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)   4.2. [Serial Console](https://wiki.openwrt.org/doc/hardware/port.serial)  
+4.1. [DD-WRT TFTP Flashing](https://www.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
+4.2. [Serial Console](https://wiki.openwrt.org/doc/hardware/port.serial)  
 4.3. [Serial Recovery - DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/Serial_Recovery)  
 4.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
