@@ -50,5 +50,5 @@ If you’d prefer to only allow selected users to view/edit files, click ‘Add 
 5.2.4.5. Click ‘Apply Settings’.  
 NOTE: Once this has been done, and after a few minutes for your router to update, you’ll be able to access your NAS over your Network.  
 
-6. Accessing NAS from Linux Mint.  
-6.1. 
+6. Automounting a SAMBA NAS from Linux Mint.  
+6.1. [HowTo: Auto Mounting SAMBA Shares Using AutoFS](https://forums.linuxmint.com/viewtopic.php?f=42&t=144997)  
