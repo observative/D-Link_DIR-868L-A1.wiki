@@ -25,7 +25,7 @@ I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpres
 4.3.1. # `mkdir -p /opt/etc/config`  
 4.3.2. # `cd /opt/etc/config`  
 4.3.3. # `cat > useradd.startup`  
-4.3.4. Enter the following 3 lines pressing enter after each line:  
+4.3.4. Enter the following 3 lines pressing enter after each line (remove wordwrap from last line):  
 `#!/bin/sh`  
 `echo 'git:x:120:' >> /tmp/etc/group`  
 `echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /tmp/etc/passwd`  
