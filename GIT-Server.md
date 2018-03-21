@@ -10,10 +10,10 @@ I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpres
 4.1.2. # `cd /opt/usr/bin`  
 4.1.3. # `cat > startup-scripts`  
 4.1.4. Enter the following 4 lines pressing enter after each line:  
-#!/bin/sh  
-for I in &#96;/bin/ls /opt/etc/config/*.startup&#96;;do  
-sh $I &  
-done  
+`#!/bin/sh`  
+`for I in '/bin/ls /opt/etc/config/*.startup';do`  
+`sh $I &`  
+`done`  
 4.1.5. Press Ctrl+D to save and return to the prompt.  
 4.1.6. # `chmod +x startup-scripts`  
 4.2. It is important to set the system to use this new script on each boot.  
@@ -26,8 +26,8 @@ done
 4.3.2. # `cd /opt/etc/config`  
 4.3.3. # `cat > useradd.startup`  
 4.3.4. Enter the following 3 lines pressing enter after each line:  
-#!/bin/sh  
-echo 'git:x:120:' >> /tmp/etc/group  
-echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /tmp/etc/passwd  
+`#!/bin/sh`  
+`echo 'git:x:120:' >> /tmp/etc/group`  
+`echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /tmp/etc/passwd`  
 4.3.5. Press Ctrl+D to save and return to the prompt.  
 4.3.6. # `chmod +x useradd.startup`  
