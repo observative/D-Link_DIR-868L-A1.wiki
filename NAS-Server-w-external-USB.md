@@ -8,6 +8,7 @@ This page needs some work...
 4.1. [LUKS on AsusWRT/Entware/armv7](https://www.snbforums.com/threads/usb-disk-encryption-on-asuswrt-merlin.31586/) for armv7.  
 4.2. [LUKS on Tomato/Optware/armv7](http://forums.zyxmon.org/viewtopic.php?f=5&t=5386).  
 4.3. [LUKS on OpenWRT/Optware/mipsel](https://wiki.openwrt.org/doc/howto/disk.encryption).  
+4.4. [LUKS on AusuWRT/Optware/armv7](https://github.com/RMerl/asuswrt-merlin/wiki/LUKS-Encrypted-USB-Drive-HOWTO).  
   
 5. NAS  
 5.1. [Partition and Format your USB drive](https://www.dd-wrt.com/wiki/index.php/USB_storage#Step_1_-_Partition_and_format_your_USB_drive)  
