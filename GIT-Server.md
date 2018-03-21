@@ -1,3 +1,8 @@
 I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpress.com/2012/08/09/setting-up-a-git-repository-on-dd-wrt-with-usb-storage/) to use DD-WRT-3.0 as it runs kernal 4.4 and my router has an armv7 processor.
 
-1. 
+1. Set up an external [USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server-w-external-USB).  
+2. Install [Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware).  
+3. Open SSH and login to the router, then enter the following into the terminal:  
+3.1. # `opkg install git git-http nano` (press enter)  
+4. **Configure GIT Server environment:**  Once we have installed all the required programs, it is time to configure the system to be run as a server. First of all we are creating a new user in DD-WRT. The procedure consists on manually modify /etc/passwd and /etc/group files to include the new user and group configuration. However, any change you make on these files is lost on next reboot unless you have [JFFS2 enabled](https://www.dd-wrt.com/wiki/index.php/Jffs). The solution is to generate a startup script that creates the user and group on every boot...until another method is found.    
+4.1. First thing to do is to create the startup script. I placed it under /opt/usr/bin and it will execute all the *.startup files under /opt/etc/config. It’s up to you to modify locations for the ones you’d like.  
