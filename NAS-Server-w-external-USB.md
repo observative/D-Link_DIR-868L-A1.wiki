@@ -1,3 +1,14 @@
+This page needs some work...  
+  
+
+3. JFFS  
+3.1 In addition to USB formatting you need to set up [JFFS](https://www.dd-wrt.com/wiki/index.php/Jffs).  
+  
+4. LUKS  
+4.1. [LUKS on AsusWRT/Entware/armv7](https://www.snbforums.com/threads/usb-disk-encryption-on-asuswrt-merlin.31586/) for armv7.  
+4.2. [LUKS on Tomato/Optware/armv7](http://forums.zyxmon.org/viewtopic.php?f=5&t=5386).  
+4.3. [LUKS on OpenWRT/Optware/mipsel](https://wiki.openwrt.org/doc/howto/disk.encryption).  
+  
 5. NAS  
 5.1. [Partition and Format your USB drive](https://www.dd-wrt.com/wiki/index.php/USB_storage#Step_1_-_Partition_and_format_your_USB_drive)  
 5.2. [Creating a DD-WRT NAS](https://www.bestbackups.com/dd-wrt-nas/)  
@@ -18,6 +29,6 @@
 If you’d prefer to only allow selected users to view/edit files, click ‘Add User’ and fill in their details - making sure that ‘Samba’ is checked for all of them.  
 5.2.4.5. Click ‘Apply Settings’.  
 NOTE: Once this has been done, and after a few minutes for your router to update, you’ll be able to access your NAS over your Network.  
-
+  
 6. Automounting a SAMBA NAS from Linux Mint.  
 6.1. [HowTo: Auto Mounting SAMBA Shares Using AutoFS](https://forums.linuxmint.com/viewtopic.php?f=42&t=144997)  
