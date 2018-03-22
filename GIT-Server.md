@@ -40,4 +40,18 @@ And a new user has access granted to the server. For each new user follow the sa
 7.4. # `git --bare init`  
 7.5 # `cd ..`  
 7.6. # `chown -R git:git project.git`  
-Now on your laptop you can push the first version of their project into that repository by adding it as a remote and pushing up a branch.  
+8. Now on your laptop you can push the first version of their project into that repository by adding it as a remote and pushing up a branch.  
+8.1. $ `cd myproject`  
+8.2. $ `git init`  
+8.3. $ `git add .`  
+8.4. $ `touch README`  
+8.5. $ `git add README`  
+8.6. $ `git commit -m 'initial commit'`  
+8.7. $ `git remote add origin git@router.addr:repositories/project.git`  
+8.8. $ `git push origin master`  
+9. At this point, the others can clone it down and push changes back up just as easily:  
+9.1. $ `git clone git@gitserver:/opt/git/project.git`  
+9.2. $ `vim README`  
+9.3. $ `git commit -am 'fix for the README file'`  
+9.4. $ `git push origin master`  
+And we are done!!!  
