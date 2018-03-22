@@ -40,7 +40,7 @@ And a new user has access granted to the server. For each new user follow the sa
 7.4. # `git --bare init`  
 7.5 # `cd ..`  
 7.6. # `chown -R git:git project.git`  
-8. Now on your laptop you can push the first version of their project into that repository by adding it as a remote and pushing up a branch.  
+8. GIT Server Usage: Now on your laptop you can push the first version of their project into that repository by adding it as a remote and pushing up a branch.  
 8.1. $ `cd myproject`  
 8.2. $ `git init`  
 8.3. $ `git add .`  
@@ -54,4 +54,9 @@ And a new user has access granted to the server. For each new user follow the sa
 9.2. $ `vim README`  
 9.3. $ `git commit -am 'fix for the README file'`  
 9.4. $ `git push origin master`  
-And we are done!!!  
+10. And we are done!!! Well not quite. There is the subject of web management of git. There are the following choices that seem viable for use on a router with limited horsepower:  
+10.1. [Git - git-http-backend Lighttpd Documentation](https://git-scm.com/docs/git-http-backend#git-http-backend-Lighttpd) since DD-WRT comes with Lighttpd.  
+10.2. [GitLab Community Edition](https://gitlab.com/gitlab-org/gitlab-ce)  
+Before trying to install gitlab, you need to install [Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian-Jessie).  
+10.2.1. [How to Install Gitlab on Debian 8 (Jessie)](https://www.howtoforge.com/tutorial/how-to-install-gitlab-on-debian-8/)  
+10.2.2. [Setup GitLab on Debian 7 with existing Apache Web Server](https://kevingoedecke.me/2015/09/17/setup-gitlab-on-debian-7-with-existing-apache-webserver/)  
