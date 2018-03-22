@@ -11,18 +11,24 @@ NOTE: You might need to edit the above file. Look at the [code](https://github.c
 1.8. # `touch /opt/etc/chroot-services.list`  
 1.9. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
 Now when you want to start or stop installed services in debian you can type the following into the ssh terminal:  
-debian start  
-debian stop  
-debian restart  
-debian enter  
-debian status  
+\# `debian start`  
+\# `debian stop`  
+\# `debian restart`  
+\# `debian enter`  
+\# `debian status`  
 NOTE: don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
 2. Enter chrooted debian: the terminal username will change from root@ to admin@  
 2.1. # `debian enter`  
-2.2. Run update to see if some recent packages are available  
-# `apt update && apt upgrade -y`  
-2.3.  
-  
+2.2. Run update to see if some recent packages are available.  
+\# `apt update && apt upgrade -y`  
+2.3. Set your country time zone.  
+\# `dpkg-reconfigure tzdata`  
+2.4. Install some packages, ex. wget.  
+\# `apt install wget`  
+Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
+2.5. To exit chrooted debian just type exit.  
+\# `exit`  
+    
 [NSLU2-Linux - Debian / BuildImage](http://www.nslu2-linux.org/wiki/pmwiki.php?pagename=Debian/BuildImage)  
 [How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
   
