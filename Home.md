@@ -32,6 +32,7 @@ In order to flash the router you need a serial connection to it. This is not sta
 4.3. [Serial Recovery: TFTP](https://www.dd-wrt.com/wiki/index.php/Serial_Recovery)  
 4.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
   
-5. NAS  
-
-6. Automounting a SAMBA NAS from Linux Mint.  
+5. References  
+5.1. [svn.dd-wrt.com](http://svn.dd-wrt.com/)  
+5.2. [Home · Entware/Entware Wiki](https://github.com/Entware/entware/wiki)  
+5.3. [Home · RMerl/asuswrt-merlin Wiki](https://github.com/RMerl/asuswrt-merlin/wiki)  
