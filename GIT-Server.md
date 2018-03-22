@@ -4,11 +4,11 @@ I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpres
 2. Install [Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware).  
 3. Install git and git-http by opening an SSH terminal, logging into the router then entering the following into the terminal and pressing enter:  
 3.2. # `opkg install git git-http`  
-4. Configure GIT Server environment: Create a git user in DD-WRT by entering the following into the terminal and pressing enter after each line:  
+4. Configure GIT Server: Create a git user in DD-WRT by entering the following into the terminal and pressing enter after each line:  
 4.1. # `echo 'git:x:120:' >> /etc/group` (press enter)  
 4.2. # `echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /etc/passwd` (press enter)  
 4.3. Restart the router from the Web-->Administration-->Management  "Reboot router".
-5. Configure GIT Server environment: Create the home directory for the git user by entering the following into the ssh terminal and pressing enter after each line:  
+5. Configure GIT Server: Create the home directory for the git user by entering the following into the ssh terminal and pressing enter after each line:  
 5.1. # `mkdir -p /opt/home/git`  
 5.2. # `cd /opt/home/git`  
 5.3. # `mkdir .ssh`  
@@ -21,3 +21,15 @@ By using git-shell command as the shell, git is not able to access a complete sh
 Directory repositories is the place where the different project will be stored. Symlink the repositories directory on the data partition to the opt partition's home/git folder to provide additional storage.  
 5.8. # `chown -R git:git git`  
 Remember that, as whenever doing something under git user home directory, we should set the correct ownership.  
+6. Configure GIT Server:  Add a new user by add a public key to the authorized_keys file on the server. On your laptop open a terminal and execute the following to generate the private and public key:  
+6.1. $ `cd ~`  
+6.2. $ `ssh-keygen -t rsa`  
+6.3. $ `cd .ssh`  
+6.4. $ `ls -l`  
+6.5. $ `cat id_rsa.pub`  
+6.6. $ `scp ~/.ssh/id_rsa.pub root@router.addr:/opt/home/git/.ssh`  
+6.7. From the SSH terminal to the router, enter the following pressing enter after each line:  
+6.8. # `cd /opt/home/git/.ssh`  
+6.9. # `cat id_rsa.pub >> authorized_keys`  
+6.10. # `rm -rf id_rsa.pub`  
+And a new user has access granted to the server. For each new user follow the same steps.  
