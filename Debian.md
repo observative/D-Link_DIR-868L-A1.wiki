@@ -1,9 +1,10 @@
 1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive. Open a terminal and enter the following pressing enter after each line:  
-1.0. $ `ssh root@remote_host` (enter your web administration password)  
-1.1. # `cd /opt`  
-1.2. # `wget -c -O debian_jessie8.9-arm_clean.tgz goo.gl/MZHjgv`  
-1.3. # `tar -xvzf ./debian_jessie8.9-arm_clean.tgz`  
-1.4. Create a Startup-Script by copy and pasting all of the following lines at one time into the terminal:  
+1.1. $ `ssh root@remote_host` (enter your web administration password)  
+1.2. # `opkg install nano findutils`  
+1.2. # `cd /opt`  
+1.3. # `wget -O debian_jessie8.9-arm_clean.tgz http://goo.gl/MZHjgv`  
+1.4. # `tar -xvzf ./debian_jessie8.9-arm_clean.tgz`  
+1.5. Create a Startup-Script by copy and pasting all of the following lines at one time into the terminal:  
 cat >> /opt/etc/init.d/S99debian << 'EOF'  
 #!/bin/sh  
 PATH=/opt/bin:/opt/sbin:/sbin:/bin:/usr/sbin:/usr/bin  
