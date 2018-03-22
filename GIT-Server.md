@@ -60,3 +60,5 @@ And a new user has access granted to the server. For each new user follow the sa
 Before trying to install gitlab, you need to install [Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian-Jessie).  
 10.2.1. [How to Install Gitlab on Debian 8 (Jessie)](https://www.howtoforge.com/tutorial/how-to-install-gitlab-on-debian-8/)  
 10.2.2. [Setup GitLab on Debian 7 with existing Apache Web Server](https://kevingoedecke.me/2015/09/17/setup-gitlab-on-debian-7-with-existing-apache-webserver/)  
+  
+[Next --> Plex Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex-Server)  
