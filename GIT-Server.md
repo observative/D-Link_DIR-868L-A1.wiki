@@ -5,8 +5,8 @@ I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpres
 3. Install git and git-http by opening an SSH terminal, logging into the router then entering the following into the terminal and pressing enter:  
 3.2. # `opkg install git git-http`  
 4. Configure GIT Server: Create a git user in DD-WRT by entering the following into the terminal and pressing enter after each line:  
-4.1. # `echo 'git:x:120:' >> /etc/group` (press enter)  
-4.2. # `echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /etc/passwd` (press enter)  
+4.1. # `echo 'git:x:120:' >> /etc/group`  
+4.2. # `echo 'git:x:120:120:git version control,,,:/opt/home/git:/opt/bin/git-shell' >> /etc/passwd`  
 4.3. Restart the router from the Web-->Administration-->Management  "Reboot router".
 5. Configure GIT Server: Create the home directory for the git user by entering the following into the ssh terminal and pressing enter after each line:  
 5.1. # `mkdir -p /opt/home/git`  
@@ -33,3 +33,11 @@ Remember that, as whenever doing something under git user home directory, we sho
 6.9. # `cat id_rsa.pub >> authorized_keys`  
 6.10. # `rm -rf id_rsa.pub`  
 And a new user has access granted to the server. For each new user follow the same steps.  
+7.  Configure GIT Server:  Create a new repository by entering the following into the router ssh terminal:  
+7.1. # `cd /data/repositories`  
+7.2. # `mkdir project.git`  
+7.3. # `cd project.git`  
+7.4. # `git --bare init`  
+7.5 # `cd ..`  
+7.6. # `chown -R git:git project.git`  
+Now on your laptop you can push the first version of their project into that repository by adding it as a remote and pushing up a branch.  
