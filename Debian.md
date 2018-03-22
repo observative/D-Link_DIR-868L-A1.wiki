@@ -55,7 +55,7 @@ After installing a lot of packages, it's better to make a backup, if something g
 2. BackUp debian  
 \# `cd /opt`  
 \# `tar -cvzf ./chosen_debian_name.tgz ./debian/`  
-Restore debian when needed  
+3. Restore debian when needed  
 \# `cd /opt`  
 \# `tar -xvzf ./chosen_debian_name.tgz`  
   
