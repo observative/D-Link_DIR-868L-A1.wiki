@@ -26,4 +26,4 @@
 4.3. [LUKS on OpenWRT/Optware/mipsel](https://wiki.openwrt.org/doc/howto/disk.encryption).  
 4.4. [LUKS on AusuWRT/Optware/armv7](https://github.com/RMerl/asuswrt-merlin/wiki/LUKS-Encrypted-USB-Drive-HOWTO).  
   
-  
+[Next --> NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server)  
