@@ -17,3 +17,5 @@ NOTE: Do NAS USB setup first! You have been warned.
 4. Before upgrading DD-WRT, it is best to remove the Entware drive, or at least disable USB support. Upgrading DD-WRT should not cause any problem to your Entware installation, so long as the devs do not change the PATH or LD_LIBRARY_PATH variables mentioned above. After upgrading, just plug the drive back in or enable USB support again. Then open a SSH terminal and issue the following commands:  
 4.1. # `opkg update` (click enter)  
 4.2. # `opkg upgrade` (click enter)  
+  
+[Next --> Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
