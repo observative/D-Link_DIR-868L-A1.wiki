@@ -29,6 +29,36 @@ Now you have a full Debian distro and may install any package from [here](https:
 2.5. To exit chrooted debian just type exit.  
 \# `exit`  
     
+HOW TO UNINSTALL DEBIAN  
+  
+It's very important to unmount external folder before removing debian, if not - all content from that directory will be deleted: movies, music files, photos...  
+  
+1 - Stop debian and unmount external folder  
+\# `debian stop`  
+\# `/opt/etc/init.d/S99debian stop`  
+2 - Remove entire debian directory  
+\# `rm -r /opt/debian`  
+3 - Remove startup script  
+\# `rm /opt/etc/init.d/S99debian`  
+\# `rm /opt/bin/debian`  
+4 - Reboot router  
+\# `reboot`  
+  
+HOW TO BACKUP-RESTORE DEBIAN  
+  
+After installing a lot of packages, it's better to make a backup, if something goes wrong just restore it without reconfigure all off your work.  
+  
+   It's very important to unmount external folder before backing up debian, if not - all content from that directory will be included in archive and may become huge...  
+  
+1. Stop debian and unmount external folder  
+\# `debian stop`  
+2. BackUp debian  
+\# `cd /opt`  
+\# `tar -cvzf ./chosen_debian_name.tgz ./debian/`  
+Restore debian when needed  
+\# `cd /opt`  
+\# `tar -xvzf ./chosen_debian_name.tgz`  
+  
 [NSLU2-Linux - Debian / BuildImage](http://www.nslu2-linux.org/wiki/pmwiki.php?pagename=Debian/BuildImage)  
 [How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
   
