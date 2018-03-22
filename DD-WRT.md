@@ -25,4 +25,4 @@
 4.3. [Serial Recovery: TFTP](https://www.dd-wrt.com/wiki/index.php/Serial_Recovery)  
 4.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
   
-Proceed to [USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
+[Next --> USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
