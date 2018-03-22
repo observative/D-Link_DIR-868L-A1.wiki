@@ -1,14 +1,7 @@
 This page needs some work...  
   
-
-3. JFFS  
-3.1 In addition to USB formatting you need to set up [JFFS](https://www.dd-wrt.com/wiki/index.php/Jffs).  
-  
-4. LUKS  
-4.1. [LUKS on AsusWRT/Entware/armv7](https://www.snbforums.com/threads/usb-disk-encryption-on-asuswrt-merlin.31586/) for armv7.  
-4.2. [LUKS on Tomato/Optware/armv7](http://forums.zyxmon.org/viewtopic.php?f=5&t=5386).  
-4.3. [LUKS on OpenWRT/Optware/mipsel](https://wiki.openwrt.org/doc/howto/disk.encryption).  
-4.4. [LUKS on AusuWRT/Optware/armv7](https://github.com/RMerl/asuswrt-merlin/wiki/LUKS-Encrypted-USB-Drive-HOWTO).  
+1. Attach your [properly formatted external USB drive](https://github.com/observative/D-Link_DIR-868L-A1/wiki/External-USB) to the router.  
+2. 
   
 5. NAS  
 5.1. [Partition and Format your USB drive](https://www.dd-wrt.com/wiki/index.php/USB_storage#Step_1_-_Partition_and_format_your_USB_drive)  
