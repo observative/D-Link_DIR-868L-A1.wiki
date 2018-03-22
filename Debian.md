@@ -7,7 +7,21 @@
 1.5. # `cd /opt/etc/init.d`  
 1.6. # `wget https://github.com/observative/D-Link_DIR-868L-A1/raw/master/Debian/S99debian`  
 NOTE: You might need to edit the above file. Look at the [code](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/Debian/S99debian) and determine if EXT_DIR and CHROOT_DIR are correct for your router's paths. You can find your router paths on the router's Web Services-->USB page. To modify the script enter the following into the ssh terminal: `nano /opt/etc/init.d/S99debian`. After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
-1.5. # `chmod 755 /opt/etc/init.d/S99debian`  
+1.7. # `chmod 755 /opt/etc/init.d/S99debian`  
+1.8. # `touch /opt/etc/chroot-services.list`  
+1.9. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
+Now when you want to start or stop installed services in debian you can type the following into the ssh terminal:  
+debian start  
+debian stop  
+debian restart  
+debian enter  
+debian status  
+NOTE: don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
+2. Enter chrooted debian: the terminal username will change from root@ to admin@  
+2.1. # `debian enter`  
+2.2. Run update to see if some recent packages are available  
+# `apt update && apt upgrade -y`  
+2.3.  
   
 [NSLU2-Linux - Debian / BuildImage](http://www.nslu2-linux.org/wiki/pmwiki.php?pagename=Debian/BuildImage)  
 [How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
