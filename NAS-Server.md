@@ -13,3 +13,5 @@ NOTE: Once this has been done, and after a few minutes for your router to update
 ![Example NAS settings](https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/images/DD-WRT_NAS-Samba-Shares.png)
 3. Automounting a SAMBA NAS from Linux Mint.  
 3.1. [HowTo: Auto Mounting SAMBA Shares Using AutoFS](https://forums.linuxmint.com/viewtopic.php?f=42&t=144997)  
+  
+[Next --> Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware)  
