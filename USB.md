@@ -2,7 +2,7 @@
 1.1. optware ext4 2GB  
 1.2. swap linux_swap 2GB  
 1.3. data ext4 remainder-12GB  
-1.4. ownCloud ext4 10GB  
+1.4. media ext4 10GB  
 1.5. jffs ext4 2GB  
 2. Attach the external USB drive to the Router.  
 2.1. Open the router's web page and navigate to Services-->USB  
