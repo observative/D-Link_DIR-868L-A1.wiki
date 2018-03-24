@@ -1,3 +1,4 @@
+[Installing Debian chroot envrionment](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
 1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive. Open a terminal and enter the following pressing enter after each line:  
 1.1. $ `ssh root@remote_host` (enter your web administration password)  
 1.2. # `opkg install nano findutils gawk`  
