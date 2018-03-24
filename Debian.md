@@ -1,6 +1,6 @@
 1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive. Open a terminal and enter the following pressing enter after each line:  
 1.1. $ `ssh root@remote_host` (enter your web administration password)  
-1.2. # `opkg install nano findutils awk`  
+1.2. # `opkg install nano findutils gawk`  
 1.2. # `cd /opt`  
 1.3. # `wget -O debian_jessie8.9-arm_clean.tgz http://goo.gl/MZHjgv`  
 1.4. # `tar -xvzf ./debian_jessie8.9-arm_clean.tgz`  
