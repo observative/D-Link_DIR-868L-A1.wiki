@@ -4,14 +4,18 @@
 [Quick and easy bootstrap of Debian 8 (Jessie) for armhf](https://blog.lazy-evaluation.net/posts/linux/debian-armhf-bootstrap.html)  
   
 1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive. Open a terminal and enter the following pressing enter after each line:  
-1.1. $ `ssh root@remote_host` (enter your web administration password)  
+1.1. $ `ssh root@remote_host_ip` (enter your web administration password)  
 1.2. # `opkg install nano findutils gawk`  
-1.2. # `cd /opt`  
-1.3. # `wget -O debian_jessie8.9-arm_clean.tgz http://goo.gl/MZHjgv`  
-1.4. # `tar -xvzf ./debian_jessie8.9-arm_clean.tgz`  
+1.2. # `mkdir -p /opt/debian`  
+1.3. # `opkg install debootstrap`  
+1.4. Edit `/opt/bin/install-debian` script, enter the following into the ssh terminal: `nano /opt/bin/install-debian`.  
+1.5. Change `ARCH=armel` to `ARCH=armhf`.  
+1.5. Change the codename to `DISTRO=stretch`.  
+1.5. After editing save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
 1.5. # `cd /opt/etc/init.d`  
 1.6. # `wget https://github.com/observative/D-Link_DIR-868L-A1/raw/master/Debian/S99debian`  
 NOTE: You might need to edit the above file. Look at the [code](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/Debian/S99debian) and determine if EXT_DIR and CHROOT_DIR are correct for your router's paths. You can find your router paths on the router's Web Services-->USB page. To modify the script enter the following into the ssh terminal: `nano /opt/etc/init.d/S99debian`. After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
+1.6. You can also edit /opt/etc/init.d/S99debian script and make your storages available to debian environment as is supposed in comments in start function.   
 1.7. # `chmod 755 /opt/etc/init.d/S99debian`  
 1.8. # `touch /opt/etc/chroot-services.list`  
 1.9. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
