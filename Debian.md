@@ -1,21 +1,28 @@
+1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
+1.1. $ `ssh root@remote_host_ip` (Enter your web administration password.)  
+1.2. # `opkg install nano`  
+1.3. # `opkg install debootstrap`  
+  
+2. Install Chroot-Debian. Edit /opt/bin/install-debian script. Use the direction keys to navigate and CTRL+SHIFT+C and CTRL+SHIFT+V to copy and paste.  
+2.1. Enter the following into the ssh terminal: `nano /opt/bin/install-debian`.  
+2.2. Change `ARCH=armel` to `ARCH=armhf`.  
+2.3. Change the codename to `DISTRO=stable`.  
+2.4. Change the mirror to `MIRROR=https://mirrors.kernel.org/debian`.  
+2.5. Change `/opt/sbin/debootstrap $VARIANT $INCLUDE --arch $ARCH $DISTRO $TARGET $MIRROR`  
+to  
+`/opt/sbin/debootstrap --arch $ARCH --foreign --include=openssh-server $DISTRO $TARGET $MIRROR`  
+2.6. Use the After editing save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
+  
+3. Chroot-Debian usage.  
+3.1. Backup and Restore Chroot-Debian.  
+  
+  
 [Debian chroot](https://wiki.debian.org/chroot)  
 [Debian debootstrap](https://wiki.debian.org/Debootstrap)  
 [Installing Debian chroot with Entware](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
 [Quick and easy bootstrap of Debian 8 (Jessie) for armhf](https://blog.lazy-evaluation.net/posts/linux/debian-armhf-bootstrap.html)  
   
-1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive. Open a terminal and enter the following pressing enter after each line:  
-1.1. $ `ssh root@remote_host_ip` (enter your web administration password)  
-1.2. # `opkg install nano findutils gawk`  
-1.2. # `mkdir -p /opt/debian`  
-1.3. # `opkg install debootstrap`  
-1.4. Edit `/opt/bin/install-debian` script, enter the following into the ssh terminal: `nano /opt/bin/install-debian`.  
-1.5. Change `ARCH=armel` to `ARCH=armhf`.  
-1.5. Change the codename to `DISTRO=stretch`.  
-1.5. Change the mirror to `MIRROR=https://mirrors.kernel.org/debian`.  
-1.5. Change `/opt/sbin/debootstrap $VARIANT $INCLUDE --arch $ARCH $DISTRO $TARGET $MIRROR`  
-to  
-`/opt/sbin/debootstrap --arch=$ARCH $DISTRO $TARGET $MIRROR`  
-1.5. After editing save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
+1. [How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/): Download and extract prepared archive.
   
 1.5. # `cd /opt/etc/init.d`  
 1.6. # `wget https://github.com/observative/D-Link_DIR-868L-A1/raw/master/Debian/S99debian`  
