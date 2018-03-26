@@ -21,6 +21,7 @@
 3.2.2. Copy the UUID of your opt partition.  
 3.2.3. Paste the UUID into the "Mount this Partition to /opt" text box near the top of the page.  
 3.3. Apply Setting.  
+3.4. From Administration-->Management enable jffs internal flash support and then click "Apply Settings".  
 4. LUKS  
 4.1. [LUKS on AsusWRT/Entware/armv7](https://www.snbforums.com/threads/usb-disk-encryption-on-asuswrt-merlin.31586/) for armv7.  
 4.2. [LUKS on Tomato/Optware/armv7](http://forums.zyxmon.org/viewtopic.php?f=5&t=5386).  
