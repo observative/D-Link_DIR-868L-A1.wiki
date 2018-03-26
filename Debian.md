@@ -11,7 +11,12 @@
 1.4. Edit `/opt/bin/install-debian` script, enter the following into the ssh terminal: `nano /opt/bin/install-debian`.  
 1.5. Change `ARCH=armel` to `ARCH=armhf`.  
 1.5. Change the codename to `DISTRO=stretch`.  
+1.5. Change the mirror to `MIRROR=https://mirrors.kernel.org/debian`.  
+1.5. Change `/opt/sbin/debootstrap $VARIANT $INCLUDE --arch $ARCH $DISTRO $TARGET $MIRROR`  
+to  
+`/opt/sbin/debootstrap --arch=$ARCH $DISTRO $TARGET $MIRROR`  
 1.5. After editing save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
+  
 1.5. # `cd /opt/etc/init.d`  
 1.6. # `wget https://github.com/observative/D-Link_DIR-868L-A1/raw/master/Debian/S99debian`  
 NOTE: You might need to edit the above file. Look at the [code](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/Debian/S99debian) and determine if EXT_DIR and CHROOT_DIR are correct for your router's paths. You can find your router paths on the router's Web Services-->USB page. To modify the script enter the following into the ssh terminal: `nano /opt/etc/init.d/S99debian`. After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENTER and exit nano with CTRL-X.  
