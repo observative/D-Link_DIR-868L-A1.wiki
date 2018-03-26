@@ -16,10 +16,11 @@ to
 2.8. Change CHROOT_DIR to `CHROOT_DIR=/opt/debian`.  
 2.9. If you formatted your USB as suggested in this wiki, then remove `#` preceding `EXT_DIR=/data` and `EXT_DIR2=/media`.  
 2.10. After editing save changes with CTRL-O, press ENTER and exit nano with CTRL-X.  
-2.11. # `touch /opt/etc/chroot-services.list`  
-NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
 2.12. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
-2.13. Enter chrooted debian: the terminal username will change from root@ to admin@  
+2.11. # `touch /opt/etc/chroot-services.list`  
+2.12. # `echo 'ssh' > /opt/debian/chroot-services.list`.  
+NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
+2.13. # `install-debian`.    
 2.14. # `debian enter`  
 2.15. Run update to see if some recent packages are available.  
 \# `apt update && apt upgrade -y`  
@@ -66,9 +67,8 @@ It's very important to unmount external folder before removing debian, if not - 
 **References** 
 [NSLU2-Linux - Debian / BuildImage](http://www.nslu2-linux.org/wiki/pmwiki.php?pagename=Debian/BuildImage)  [Debian chroot](https://wiki.debian.org/chroot)  
 [Debian debootstrap](https://wiki.debian.org/Debootstrap)  
-[Installing Debian chroot with Entware](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
-[Quick and easy bootstrap of Debian 8 (Jessie) for armhf](https://blog.lazy-evaluation.net/posts/linux/debian-armhf-bootstrap.html)  
-[How to Install Debian Jessie - Arm](https://www.hqt.ro/how-to-install-debian-jessie-arm/)  
+[Entware debootstrap debian environment](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
+[DontBeAPadavan chroot-debian](https://github.com/DontBeAPadavan/chroot-debian)  
 [How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
   
 [Next --> Git Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
