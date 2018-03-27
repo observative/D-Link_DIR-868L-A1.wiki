@@ -1,6 +1,5 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
 1.1. $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. # `opkg install nano bash acl coreutils-chroot binutils perl tar wget`  
 1.3. # `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`.  
 1.4. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
 1.5. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
