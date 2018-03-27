@@ -1,8 +1,10 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
 1.1. $ `ssh root@remote_host_ip` (Enter your web administration password.)  
+1.2. # `opkg install busybox ar coreutils-chroot coreutils-readlink xz`.  
+1.2. # `opkg install debootstrap`.  
+  
 1.3. # `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`.  
 1.4. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
-1.5. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
 1.6. # `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`.  
 1.7. Change CHROOT_DIR to:  
 \# `nano /opt/etc/init.d/S99debian`.  
@@ -11,9 +13,7 @@ NOTE: After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENT
 \# `chmod 755 /opt/etc/init.d/S99debian`.  
 1.9. # `touch /opt/etc/chroot-services.list`  
 1.10. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`.  
-1.11. # `cp /etc/hosts /opt/debian/etc/`.  
 1.12. # `debian enter`.  
-1.13. # `
       
 2. Install Chroot-Debian. Edit install scripts. Use the direction keys to navigate and CTRL+SHIFT+C and CTRL+SHIFT+V to copy and paste.  
 2.1. Enter the following into the ssh terminal: # `nano /opt/bin/install-debian`.  
