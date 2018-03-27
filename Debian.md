@@ -15,12 +15,13 @@ to
 2.7. Enter the following into the ssh terminal: # `nano /opt/etc/init.d/S99debian`.  
 2.8. Change CHROOT_DIR to `CHROOT_DIR=/opt/debian`.  
 2.9. If you formatted your USB as suggested in this wiki, then remove `#` preceding `EXT_DIR=/data` and `EXT_DIR2=/media`.  
-2.10. After editing save changes with CTRL-O, press ENTER and exit nano with CTRL-X.  
+2.10. After editing save changes with CTRL-O, press ENTER and exit nano with CTRL-X. 
+2.13. # `install-debian`.  
+NOTE: If installation fails, reboot from the Administration-->Management page and try `install-debian` again. Repeat if necessary it will eventually install.  
 2.12. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
 2.11. # `touch /opt/etc/chroot-services.list`  
-2.12. # `echo 'ssh' > /opt/debian/chroot-services.list`.  
-NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
-2.13. # `install-debian`.    
+2.12. # `echo 'ssh' > /opt/etc/chroot-services.list`.  
+NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list 
 2.14. # `debian enter`  
 2.15. Run update to see if some recent packages are available.  
 \# `apt update && apt upgrade -y`  
