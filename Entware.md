@@ -5,6 +5,8 @@ NOTE: Do NAS USB setup first! You have been warned.
 1.1. # `cd /opt (click enter)`  
 1.2. # `wget http://bin.entware.net/armv7sf-k3.2/installer/generic.sh` (click enter)  
 1.2. # `sh generic.sh` (click enter)  
+1.2.b. # `wget http://pkg.entware.net/binaries/armv7/installer/entware_install.sh`.  
+1.2. # `sh entware_install.sh` (click enter)  
 1.3. # `opkg update` (click enter)  
 1.4. # `opkg upgrade` (click enter)  
 2. The final step is to add the following commands to the start-up script (Administration tab - then Commands). The sleep value can be adjusted, but 10 is long enough for most USB Harddrives/routers:  
