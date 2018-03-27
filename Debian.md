@@ -1,6 +1,6 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
 1.1. $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. # `opkg install nano`  
+1.2. # `opkg install nano bash acl`  
 1.3. # `opkg install debootstrap`  
   
 2. Install Chroot-Debian. Edit install scripts. Use the direction keys to navigate and CTRL+SHIFT+C and CTRL+SHIFT+V to copy and paste.  
