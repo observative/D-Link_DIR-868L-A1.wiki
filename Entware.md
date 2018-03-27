@@ -16,7 +16,7 @@ NOTE: Do NAS USB setup first! You have been warned.
 3. You are now ready to install any Entware packages you want. View [Package List](http://bin.entware.net/mipselsf-k3.4/Packages.html)  
 3.1. # `opkg update` (click enter)  
 3.2. # `opkg install (name of package)` (click enter)  
-3.3 TRANSFER FIRST PACKAGE STEP FROM DEBIAN TO HERE.  
+3.3. # `opkg install nano bash acl coreutils-chroot binutils perl tar wget`  
   
 4. Before upgrading DD-WRT, it is best to remove the Entware drive, or at least disable USB support. Upgrading DD-WRT should not cause any problem to your Entware installation, so long as the devs do not change the PATH or LD_LIBRARY_PATH variables mentioned above. After upgrading, just plug the drive back in or enable USB support again. Then open a SSH terminal and issue the following commands:  
 4.1. # `opkg update` (click enter)  
