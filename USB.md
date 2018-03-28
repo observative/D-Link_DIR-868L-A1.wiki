@@ -13,7 +13,7 @@
 2.2.3. Automatic Drive Mount  
 2.2.4. Save Settings  
 2.2.5. Apply Setting  
-2.2.6. Reboot  
+2.2.6. Reboot the router.  
   
 3. Mount Router Partitions  
 3.1. "Mount this Partition to /jffs"  
@@ -26,6 +26,7 @@
 3.2.3. Paste the UUID into the "Mount this Partition to /opt" text box near the top of the page.  
 3.3. Save Settings.  
 3.4. Apply Setting.  
+3.5. Reboot the router.  
   
 4. Enable JFFS - The steps to enable JFFS through the router web page are very specific. To avoid having to reset and reprogram your router, it's smart to make a backup here of your settings. If you follow these steps exactly, it should not lock up. If successful make another backup with jffs settings included.  
 4.1. On the router web page click on Administration.  
@@ -38,7 +39,7 @@
 4.8. The router formats the available space.  
 4.9 Wait till you get the web-GUI back, then disable "Clean JFFS" again.  
 4.10. Click "Save".  
-4.11. It may be wise to Reboot the router, just to make sure.  
+4.11. Reboot the router.  
   
 5. LUKS  
 5.1. [LUKS on AsusWRT/Entware/armv7](https://www.snbforums.com/threads/usb-disk-encryption-on-asuswrt-merlin.31586/) for armv7.  
