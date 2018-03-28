@@ -13,6 +13,7 @@
 2.2.3. Automatic Drive Mount  
 2.2.4. Save Settings  
 2.2.5. Apply Setting  
+2.2.6. Reboot  
   
 3. Mount Router Partitions  
 3.1. "Mount this Partition to /jffs"  
