@@ -12,7 +12,10 @@ NOTE: Do NAS USB setup first! You have been warned.
     `sleep 10`  
     `/opt/etc/init.d/rc.unslung start` (click "Save Startup")  
 2.2 Reboot the router from Administration-->Management.  
-  
+2.3. # `nano /opt/etc/profile`  
+2.4. Change the following line: `CHECK_OPT_PATH=0` to `CHECK_OPT_PATH=1`  
+NOTE: this is to check for sbin and bin in path.  
+    
 3. You are now ready to install any Entware packages you want. View [Package List](http://bin.entware.net/mipselsf-k3.4/Packages.html)  
 3.1. # `opkg update` (click enter)  
 3.2. # `opkg install (name of package)` (click enter)  
