@@ -78,13 +78,13 @@ It's very important to unmount external folder before removing debian, if not - 
 \# `reboot`  
     
 **References**  
-[NSLU2-Linux - Debian / BuildImage](http://www.nslu2-linux.org/wiki/pmwiki.php?pagename=Debian/BuildImage)  
 [Debian chroot](https://wiki.debian.org/chroot)  
 [Debian debootstrap](https://wiki.debian.org/Debootstrap)  
-[Install Debian using debootstrap](https://www.linuxquestions.org/questions/debian-26/how-to-install-debian-using-debootstrap-4175465295/)  
+[How to Install Debian Stretch ARM in Entware](https://www.hqt.ro/how-to-install-debian-stretch-arm/)  
 [Entware debootstrap debian environment](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
 [DontBeAPadavan chroot-debian](https://github.com/DontBeAPadavan/chroot-debian)  
 [Synology Debian chroot](http://www.courville.org/home/synology-debian-chroot)  
+[Install Debian using debootstrap](https://www.linuxquestions.org/questions/debian-26/how-to-install-debian-using-debootstrap-4175465295/)  
 [How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
   
 [Next --> Git Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
