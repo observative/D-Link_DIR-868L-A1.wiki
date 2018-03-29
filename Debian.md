@@ -6,34 +6,11 @@
 1.3. # `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`.  
 1.4. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
 1.6. # `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`.  
-1.7. Change CHROOT_DIR to:  
-\# `nano /opt/etc/init.d/S99debian`.  
-\# `CHROOT_DIR=/opt/debian`.  
-NOTE: After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENTER and exit nano with CTRL-X  
-\# `chmod 755 /opt/etc/init.d/S99debian`.  
-1.9. # `touch /opt/etc/chroot-services.list`  
+1.7. # `chmod 755 /opt/etc/init.d/S99debian`.  
 1.10. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`.  
-1.12. # `debian enter`.  
-      
-2. Install Chroot-Debian. Edit install scripts. Use the direction keys to navigate and CTRL+SHIFT+C and CTRL+SHIFT+V to copy and paste.  
-2.1. Enter the following into the ssh terminal: # `nano /opt/bin/install-debian`.  
-2.2. Change `ARCH=armel` to `ARCH=armhf`.  
-2.3. Change the codename to `DISTRO=stable`.  
-2.4. Change the mirror to `MIRROR=https://mirrors.kernel.org/debian`.  
-2.5. Change `/opt/sbin/debootstrap $VARIANT $INCLUDE --arch $ARCH $DISTRO $TARGET $MIRROR`  
-to  
-`/opt/sbin/debootstrap --arch $ARCH --foreign --include=openssh-server $DISTRO $TARGET $MIRROR`  
-2.6. After editing save changes with CTRL-O, press ENTER and exit nano with CTRL-X.  
-2.7. Enter the following into the ssh terminal: # `nano /opt/etc/init.d/S99debian`.  
-2.8. Change CHROOT_DIR to `CHROOT_DIR=/opt/debian`.  
-2.9. If you formatted your USB as suggested in this wiki, then remove `#` preceding `EXT_DIR=/data` and `EXT_DIR2=/media`.  
-2.10. After editing save changes with CTRL-O, press ENTER and exit nano with CTRL-X. 
-2.13. # `install-debian`.  
-NOTE: If installation fails, reboot from the Administration-->Management page and try `install-debian` again. Repeat if necessary it will eventually install.  
-2.12. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
-2.11. # `touch /opt/etc/chroot-services.list`  
-2.12. # `echo 'ssh' > /opt/etc/chroot-services.list`.  
-NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list 
+1.9. # `touch /opt/etc/chroot-services.list`  
+2.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
+EXAMPLE: # `echo 'ssh' > /opt/etc/chroot-services.list`  
 2.14. # `debian enter`  
 2.15. Run update to see if some recent packages are available.  
 \# `apt update && apt upgrade -y`  
