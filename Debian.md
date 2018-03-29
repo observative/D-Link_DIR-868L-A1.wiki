@@ -2,10 +2,12 @@
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
 1.2. root@host:\~/\# `opkg install nano`  
 1.3. root@host:\~/\# `opkg install debootstrap`  
-1.7. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the mirror site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function.  
-After editing each script, save settings with CTRL-O, press ENTER and exit nano with CTRL-X  
+1.4. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the mirror site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function.  
+After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano  
+1.5. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
+1.6. Run installation script and wait (5-30 minutes)  
+root@host:\~/\# `install-debian`  
   
-1.10. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
 1.11. root@host:/opt/etc/init.d# `touch /opt/debian/chroot-services.list`  
 1.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list  
 EXAMPLE: root@host:/\# `echo 'ssh' > /opt/etc/chroot-services.list`  
