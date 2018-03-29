@@ -1,37 +1,36 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. root@router:\~/\# `opkg install coreutils-chroot`  
-1.3. root@router:\~/\# `opkg install debootstrap`  
-1.4. root@router:/opt# `cd /opt`  
-1.5. root@router:/opt# `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`  
-1.6. root@router:/opt# `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`  
-1.7. root@router:/opt# `cd /opt/etc/init.d`  
-1.8. root@router:/opt/etc/init.d# `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`  
-1.9. root@router:/opt/etc/init.d# `chmod 755 /opt/etc/init.d/S99debian`  
-In this script is a path EXT_DIR to your external media folder which will be mounted in debian as /mnt, default is /mnt/sda1/Media/ (must be a single folder not the whole partition), don't forget to uncomment if is used, inside Debian, EXT_DIR /mnt/sda1/Media/ will become /mnt (Ex. you need to set Transmission download path to /mnt/transmission or a new library in Plex Media Server path to /mnt
-
-If your disk has a label change sda1 from CHROOT_DIR with your disk label, modify the script to match your settings with a text editor, use this command:
-# `nano /opt/etc/init.d/S99debian`  
-  
-1.10. root@router:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
-1.11. root@router:/opt/etc/init.d# `touch /opt/etc/chroot-services.list`  
+1.2. root@host:\~/\# `opkg install coreutils-chroot nano`  
+1.3. root@host:\~/\# `opkg install debootstrap`  
+1.4. root@host:/opt# `cd /opt`  
+1.5. root@host:/opt# `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`  
+1.6. root@host:/opt# `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`  
+1.7. root@host:/opt# `cd /opt/etc/init.d`  
+1.8. root@host:/opt/etc/init.d# `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`  
+1.9. root@host:/opt/etc/init.d# `chmod 755 /opt/etc/init.d/S99debian`  
+In this script is a path EXT_DIR to your external media folder which will be mounted in debian as /mnt, default is /mnt/sda1/Media/ (must be a single folder not the whole partition), don't forget to uncomment if is used, inside Debian, EXT_DIR /mnt/sda1/Media/ will become /mnt (Ex. you need to set Transmission download path to /mnt/transmission or a new library in Plex Media Server path to /mnt)  
+If your disk has a label change sda1 from CHROOT_DIR with your disk label, modify the script to match your settings with a text editor, use this command: root@host:/\# `nano /opt/etc/init.d/S99debian`  
+1.10. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
+1.11. root@host:/opt/etc/init.d# `touch /opt/etc/chroot-services.list`  
 1.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
-EXAMPLE: # `echo 'ssh' > /opt/etc/chroot-services.list`  
-1.13. root@router:/opt/etc/init.d# `reboot`  
+EXAMPLE: root@host:/\# `echo 'ssh' > /opt/etc/chroot-services.list`  
+1.13. root@host:/\# `cp /etc/hosts /opt/debian/etc/`  
+
+1.13. root@host:/opt/etc/init.d# `reboot`  
   
 2. Configure debian  
-2.1. root@router:\~/\# `debian enter`  
+2.1. root@host:\~/\# `debian enter`  
 1.2. Run update to see if some recent packages are available.  
-admin@chroot:\~/\# `apt update && apt upgrade -y`  
+root@chroot:\~/\# `apt update && apt upgrade -y`  
 2.3. Set your country time zone.  
-admin@chroot:\~/\# `dpkg-reconfigure tzdata`  
+root@chroot:\~/\# `dpkg-reconfigure tzdata`  
 2.4. Install some packages, ex. wget.  
-admin@chroot:\~/\# `apt install wget`  
+root@chroot:\~/\# `apt install wget`  
 2.5. Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
-admin@chroot:\~/\# 
+root@chroot:\~/\# 
 2.5. To exit chrooted debian just type exit.  
-admin@chroot:\~/\# `exit`  
-2.6. root@router:\~/\# `reboot`  
+root@chroot:\~/\# `exit`  
+2.6. root@host:\~/\# `reboot`  
   
 3. Chroot-Debian usage.  
 Now when you want to start or stop installed services in debian you can type the following into the ssh terminal:  
