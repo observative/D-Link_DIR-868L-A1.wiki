@@ -1,26 +1,32 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
-1.1. $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. # `opkg install busybox ar coreutils-chroot coreutils-readlink xz`.  
-1.2. # `opkg install debootstrap`.  
-  
-1.3. # `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`.  
-1.4. # `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`.  
-1.6. # `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`.  
-1.7. # `chmod 755 /opt/etc/init.d/S99debian`.  
-1.10. # `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`.  
-1.9. # `touch /opt/etc/chroot-services.list`  
-2.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
+1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
+1.2. root@router:\~/\# `opkg install coreutils-chroot`  
+1.3. root@router:\~/\# `opkg install debootstrap`  
+1.4. root@router:/opt# `cd /opt`  
+1.5. root@router:/opt# `wget -c -O debian_stretch-9.2-armhf_clean.tgz goo.gl/f5WGGt`  
+1.6. root@router:/opt# `tar -xvzf ./debian_stretch-9.2-armhf_clean.tgz`  
+1.7. root@router:/opt# `cd /opt/etc/init.d`  
+1.8. root@router:/opt/etc/init.d# `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`  
+1.9. root@router:/opt/etc/init.d# `chmod 755 /opt/etc/init.d/S99debian`  
+1.10. root@router:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
+1.11. root@router:/opt/etc/init.d# `touch /opt/etc/chroot-services.list`  
+1.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
 EXAMPLE: # `echo 'ssh' > /opt/etc/chroot-services.list`  
-2.14. # `debian enter`  
-2.15. Run update to see if some recent packages are available.  
-\# `apt update && apt upgrade -y`  
-2.16. Set your country time zone.  
-\# `dpkg-reconfigure tzdata`  
-2.17. Install some packages, ex. wget.  
-\# `apt install wget`  
-Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
-2.18. To exit chrooted debian just type exit.  
-\# `exit`  
+1.13. root@router:/opt/etc/init.d# `reboot`  
+  
+2. Configure debian  
+2.1. root@router:\~/\# `debian enter`  
+1.2. Run update to see if some recent packages are available.  
+admin@chroot:\~/\# `apt update && apt upgrade -y`  
+2.3. Set your country time zone.  
+admin@chroot:\~/\# `dpkg-reconfigure tzdata`  
+2.4. Install some packages, ex. wget.  
+admin@chroot:\~/\# `apt install wget`  
+2.5. Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
+admin@chroot:\~/\# 
+2.5. To exit chrooted debian just type exit.  
+admin@chroot:\~/\# `exit`  
+2.6. root@router:\~/\# `reboot`  
   
 3. Chroot-Debian usage.  
 Now when you want to start or stop installed services in debian you can type the following into the ssh terminal:  
