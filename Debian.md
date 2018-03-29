@@ -8,8 +8,9 @@
 1.7. root@host:/opt# `cd /opt/etc/init.d`  
 1.8. root@host:/opt/etc/init.d# `wget -c -O S99debian https://raw.githubusercontent.com/observative/D-Link_DIR-868L-A1/master/Debian/S99debian`  
 1.9. root@host:/opt/etc/init.d# `chmod 755 /opt/etc/init.d/S99debian`  
-In this script is a path EXT_DIR to your external media folder which will be mounted in debian as /mnt, default is /mnt/sda1/Media/ (must be a single folder not the whole partition), don't forget to uncomment if is used, inside Debian, EXT_DIR /mnt/sda1/Media/ will become /mnt (Ex. you need to set Transmission download path to /mnt/transmission or a new library in Plex Media Server path to /mnt)  
-If your disk has a label change sda1 from CHROOT_DIR with your disk label, modify the script to match your settings with a text editor, use this command: root@host:/\# `nano /opt/etc/init.d/S99debian`  
+A folder outside chroot can be mounted to /mnt folder in Debian by uncommenting the "EXT_DIR=" line (remove #). Example: A new library in Plex Media Server path to /mnt/Media. If your disk has a label change sda1 in "CHROOT_DIR=" to your disk label. To modify the script, use this command: root@host:/\# `nano /opt/etc/init.d/S99debian`  
+After editing EXT_DIR and CHROOT_DIR, save settings with CTRL-O, press ENTER and exit nano with CTRL-X  
+  
 1.10. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
 1.11. root@host:/opt/etc/init.d# `touch /opt/etc/chroot-services.list`  
 1.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/etc/chroot-services.list  
@@ -21,15 +22,15 @@ EXAMPLE: root@host:/\# `echo 'ssh' > /opt/etc/chroot-services.list`
 2. Configure debian  
 2.1. root@host:\~/\# `debian enter`  
 1.2. Run update to see if some recent packages are available.  
-root@chroot:\~/\# `apt update && apt upgrade -y`  
+admin@host:\~/\# `apt update && apt upgrade -y`  
 2.3. Set your country time zone.  
-root@chroot:\~/\# `dpkg-reconfigure tzdata`  
+admin@host:\~/\# `dpkg-reconfigure tzdata`  
 2.4. Install some packages, ex. wget.  
-root@chroot:\~/\# `apt install wget`  
+admin@host:\~/\# `apt install wget`  
 2.5. Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
-root@chroot:\~/\# 
+admin@host:\~/\# `apt-get install (name-of-package)`  
 2.5. To exit chrooted debian just type exit.  
-root@chroot:\~/\# `exit`  
+admin@host:\~/\# `exit`  
 2.6. root@host:\~/\# `reboot`  
   
 3. Chroot-Debian usage.  
