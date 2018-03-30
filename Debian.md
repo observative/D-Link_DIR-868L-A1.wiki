@@ -6,8 +6,7 @@ Commands run from inside Debian begin with 'root@chroot'.
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
 1.2. root@host:\~/\# `opkg install nano wget ca-certificates`  
 1.3. root@host:\~/\# `opkg install debootstrap`  
-1.4. root@host:\~/\# `nano /opt/bin/install-debian` Edit the script and change the MIRROR= site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script to make your storages available in debian; see comments in start function.  
-After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano  
+1.4. root@host:\~/\# `nano /opt/bin/install-debian` Edit the script and change the MIRROR= site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script to make your storages available in debian; see comments in start function. After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano.  
 1.5. root@host:\~/\# `reboot` Reboot to ensure the environment changes take.  
 1.7. root@host:\~/\# `install-debian` Run the installation and wait (5-30 minutes).  
 1.9. root@host:\~/\# `reboot`  
