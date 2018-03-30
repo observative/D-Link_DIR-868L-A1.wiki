@@ -1,3 +1,7 @@
+  
+Commands run from the router begin with 'root@host'.  
+Commands run from inside Debian begin with 'root@chroot'.  
+  
 1. Install debootstrap. Open your terminal and enter the following pressing enter after each line:  
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
 1.2. root@host:\~/\# `opkg install nano wget ca-certificates`  
@@ -6,12 +10,12 @@
 After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano  
 1.5. root@host:\~/\# `reboot` Reboot to ensure the environment changes take.  
 1.7. root@host:\~/\# `install-debian` Run the installation and wait (5-30 minutes).  
-1.9. root@host:/opt/etc/init.d# `reboot`  
+1.9. root@host:\~/\# `reboot`  
     
 2. Configure debian  
 Upon boot entware will start debian services.  
-2.1. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian` Link S99debian to bin.  
-2.2. root@host:/opt/etc/init.d# `touch /opt/debian/chroot-services.list`  
+2.1. root@host:\~/\# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian` Link S99debian to bin.  
+2.2. root@host::\~/\# `touch /opt/debian/chroot-services.list`  
 2.3. root@host:\~/\# `debian stop` We need to stop debian services to configuring debian.  
 2.4. root@host:\~/\# `start-debian` Enter the chroot shell.  
 2.5. root@chroot:\~/\# `passwd` Enter a password for the chroot.  
@@ -26,11 +30,8 @@ NOTE: Select only your country\/language, or it will take a long time to downloa
 2.12. root@host:\~/\# `tar -cvzf debian_clean.tgz debian` Make A Backup!!!
 NOTE: Copy the backup to your archive, its a lot faster and bandwidth friendly to reload something you know works.  
 2.13. root@host:\~/\# `reboot` Now you have a full running Debian distro running on your router.  
-NOTE: Don't forget to 
   
-3. Chroot-Debian usage.  
-Commands run from the router begin with 'root@host'.  
-Commands run from inside Debian begin with 'root@chroot'.   
+3. Chroot-Debian usage.   
 root@host:\~/\# `debian start`  
 root@host:\~/\# `debian stop`  
 root@host:\~/\# `debian restart`  
@@ -68,11 +69,8 @@ It's very important to unmount external folder before removing debian, if not - 
 **References**  
 [Debian chroot](https://wiki.debian.org/chroot)  
 [Debian debootstrap](https://wiki.debian.org/Debootstrap)  
-[How to Install Debian Stretch ARM in Entware](https://www.hqt.ro/how-to-install-debian-stretch-arm/)  
-[Entware debootstrap debian environment](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
-[DontBeAPadavan chroot-debian](https://github.com/DontBeAPadavan/chroot-debian)  
-[Synology Debian chroot](http://www.courville.org/home/synology-debian-chroot)  
 [Install Debian using debootstrap](https://www.linuxquestions.org/questions/debian-26/how-to-install-debian-using-debootstrap-4175465295/)  
-[How to Mount Samba Shares inside Chrooted Debian](https://www.hqt.ro/how-to-mount-samba-shares-inside-chrooted-debian/)  
+[Entware debootstrap](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
+[How to Install Debian Stretch ARM in Entware](https://www.hqt.ro/how-to-install-debian-stretch-arm/)  
   
 [Next --> Git Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
