@@ -1,8 +1,8 @@
 1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. root@host:\~/\# `opkg install nano`  
+1.2. root@host:\~/\# `opkg install nano wget`  
 1.3. root@host:\~/\# `opkg install debootstrap`  
-1.4. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the mirror site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function.  
+1.4. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the MIRROR= site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function.  
 After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano  
 1.5. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
 1.6. Run installation script and wait (5-30 minutes)  
