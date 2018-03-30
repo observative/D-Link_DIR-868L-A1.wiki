@@ -37,7 +37,6 @@ root@host:\~/\# `debian restart`
 root@host:\~/\# `debian status`  
 root@host:\~/\# `start-debian` Enter debian chroot terminal shell.  
 root@host:\~/\# `root@host:/\# `echo 'service_file_name' > /opt/debian/chroot-services.list` Add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list.  
-  
 root@chroot:\~/\# `apt-get install (name-of-package)` Install any package from [here](https://packages.debian.org/stable/allpackages).  
 root@chroot:/~/\# `exit` To exit debian chroot just type exit.  
     
