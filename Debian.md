@@ -43,26 +43,26 @@ root@chroot:/~/\# `exit` To exit debian chroot just type exit.
 4. Backup and Restore Chroot-Debian.  
 After installing a lot of packages, it's better to make a backup, if something goes wrong just restore it without reconfigure all off your work. It's very important to unmount external folder before backing up debian, if not - all content from that directory will be included in archive and may become huge...  
 4.1. Stop debian and unmount external folder  
-\# `debian stop`  
+root@host:\~/\# `debian stop`  
 4.2. BackUp debian  
-\# `cd /opt`  
-\# `tar -cvzf ./chosen_debian_name.tgz ./debian/`  
+root@host:\~/\# `cd /opt`  
+root@host:\~/\# `tar -cvzf ./chosen_debian_name.tgz ./debian/`  
 4.3. Restore debian when needed  
-\# `cd /opt`  
-\# `tar -xvzf ./chosen_debian_name.tgz`  
+root@host:\~/\# `cd /opt`  
+root@host:\~/\# `tar -xvzf ./chosen_debian_name.tgz`  
   
 5. HOW TO UNINSTALL DEBIAN  
 It's very important to unmount external folder before removing debian, if not - all content from that directory will be deleted: movies, music files, photos...  
 5.1 - Stop debian and unmount external folder  
-\# `debian stop`  
-\# `/opt/etc/init.d/S99debian stop`  
+root@host:\~/\# `debian stop`  
+root@host:\~/\# `/opt/etc/init.d/S99debian stop`  
 5.2 - Remove entire debian directory  
-\# `rm -r /opt/debian`  
+root@host:\~/\# `rm -r /opt/debian`  
 5.3 - Remove startup script  
-\# `rm /opt/etc/init.d/S99debian`  
-\# `rm /opt/bin/debian`  
+root@host:\~/\# `rm /opt/etc/init.d/S99debian`  
+root@host:\~/\# `rm /opt/bin/debian`  
 5.4 - Reboot router  
-\# `reboot`  
+root@host:\~/\# `reboot`  
     
 **References**  
 [Debian chroot](https://wiki.debian.org/chroot)  
