@@ -1,42 +1,46 @@
-1. Install debootstrap. Open a terminal and enter the following pressing enter after each line:  
+1. Install debootstrap. Open your terminal and enter the following pressing enter after each line:  
 1.1. user@computer ~ $ `ssh root@remote_host_ip` (Enter your web administration password.)  
-1.2. root@host:\~/\# `opkg install nano wget  ca-certificates`  
+1.2. root@host:\~/\# `opkg install nano wget ca-certificates`  
 1.3. root@host:\~/\# `opkg install debootstrap`  
-1.4. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the MIRROR= site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function.  
+1.4. Edit root@host:\~/\# `nano /opt/bin/install-debian` script and change the MIRROR= site and codename. If you have armv7 device with hardware floating point support it is recommended to change ARCH=armel to ARCH=armhf. You can also edit root@host:\~/\# `nano /opt/etc/init.d/S99debian` script to make your storages available in debian; see comments in start function.  
 After editing each script save settings with CTRL-O press ENTER and then CTRL-X to exit nano  
-1.5. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian`  
-1.6. Run installation script and wait (5-30 minutes)  
-root@host:\~/\# `install-debian`  
-  
-1.11. root@host:/opt/etc/init.d# `touch /opt/debian/chroot-services.list`  
-1.12. NOTE: Don't forget to add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list  
-EXAMPLE: root@host:/\# `echo 'ssh' > /opt/etc/chroot-services.list`  
-1.13. root@host:/\# `cp /etc/hosts /opt/debian/etc/`  
-
-1.13. root@host:/opt/etc/init.d# `reboot`  
-  
+1.5. root@host:\~/\# `reboot` Reboot to ensure the environment changes take.  
+1.7. root@host:\~/\# `install-debian` Run the installation and wait (5-30 minutes).  
+1.9. root@host:/opt/etc/init.d# `reboot`  
+    
 2. Configure debian  
-2.1. root@host:\~/\# `debian enter`  
-1.2. Run update to see if some recent packages are available.  
-admin@host:\~/\# `apt update && apt upgrade -y`  
-2.3. Set your country time zone.  
-admin@host:\~/\# `dpkg-reconfigure tzdata`  
-2.4. Install some packages, ex. wget.  
-admin@host:\~/\# `apt install wget`  
-2.5. Now you have a full Debian distro and may install any package from [here](https://packages.debian.org/stable/allpackages)  
-admin@host:\~/\# `apt-get install (name-of-package)`  
-2.5. To exit chrooted debian just type exit.  
-admin@host:\~/\# `exit`  
-2.6. root@host:\~/\# `reboot`  
+Upon boot entware will start debian services.  
+2.1. root@host:/opt/etc/init.d# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian` Link S99debian to bin.  
+2.2. root@host:/opt/etc/init.d# `touch /opt/debian/chroot-services.list`  
+2.3. root@host:\~/\# `debian stop` We need to stop debian services to configuring debian.  
+2.4. root@host:\~/\# `start-debian` Enter the chroot shell.  
+2.5. root@chroot:\~/\# `passwd` Enter a password for the chroot.  
+2.6. root@chroot:\~/\# `apt update` Update the debian packages.  
+2.7. root@chroot:\~/\# `apt-get install locales` Install locals for your country.  
+2.8. root@chroot:\~/\# `dpkg-reconfigure tzdata` Configure the time zone.  
+EXAMPLE: America/Los Angeles  
+2.9. root@chroot:\~/\# `dpkg-reconfigure locales` Configure the locales.  
+NOTE: Select only your country\/language, or it will take a long time to download all the locals. SPACE to select, TAB to navigate, ENTER to continue.  
+2.10. root@chroot:\~/\# `exit` We're finished configuring the debian chroot, exit the shell.  
+2.11. root@host:\~/\# `cd /opt`  
+2.12. root@host:\~/\# `tar -cvzf debian_clean.tgz debian` Make A Backup!!!
+NOTE: Copy the backup to your archive, its a lot faster and bandwidth friendly to reload something you know works.  
+2.13. root@host:\~/\# `reboot` Now you have a full running Debian distro running on your router.  
+NOTE: Don't forget to 
   
 3. Chroot-Debian usage.  
-Now when you want to start or stop installed services in debian you can type the following into the ssh terminal:  
-\# `debian start`  
-\# `debian stop`  
-\# `debian restart`  
-\# `debian enter`  
-\# `debian status`  
+Commands run from the router begin with 'root@host'.  
+Commands run from inside Debian begin with 'root@chroot'.   
+root@host:\~/\# `debian start`  
+root@host:\~/\# `debian stop`  
+root@host:\~/\# `debian restart`  
+root@host:\~/\# `debian status`  
+root@host:\~/\# `start-debian` Enter debian chroot terminal shell.  
+root@host:\~/\# `root@host:/\# `echo 'service_file_name' > /opt/debian/chroot-services.list` Add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list.  
   
+root@chroot:\~/\# `apt-get install (name-of-package)` Install any package from [here](https://packages.debian.org/stable/allpackages).  
+root@chroot:/~/\# `exit` To exit debian chroot just type exit.  
+    
 4. Backup and Restore Chroot-Debian.  
 After installing a lot of packages, it's better to make a backup, if something goes wrong just restore it without reconfigure all off your work. It's very important to unmount external folder before backing up debian, if not - all content from that directory will be included in archive and may become huge...  
 4.1. Stop debian and unmount external folder  
