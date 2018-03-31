@@ -25,4 +25,9 @@
 4.3. [Serial Recovery: TFTP](https://www.dd-wrt.com/wiki/index.php/Serial_Recovery)  
 4.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
   
+5. DD-WRT Configuration  
+5.1. If the 5GHz can't be seen once activated, change the channel and apply settings.  
+5.2. [How to Enable a Guest Access Point]  (https://www.howtogeek.com/153827/how-to-enable-a-guest-access-point-on-your-wireless-network/)  
+  
+  
 [Next --> USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
