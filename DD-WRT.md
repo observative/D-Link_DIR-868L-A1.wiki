@@ -18,12 +18,11 @@ Connect the blue wire to the first one, the black to the 3rd (in between the clu
 Use 115200/8/N/1, and keep trying ctrl+c on powerup. You should land at CFE> if successful.  
 Now, issue: `flash -noheader : flash1.trx`  
 Timing is critical and you may need to try a few times to get it. Set your ip static to 192.168.1.2/255.255.255.0 and tftp your firmware of choice.  
-So far, I've only tried shibby's tomato, and everything seems to work well except for 5ghz.  
-edit: flashed the stock dlink a1 firmware and still no 5ghz. I downloaded the openrg firmware (.rms file) but don't know how to flash this. Any tips would be appreciated.  
-Code:  
+Code: to enable 5G  
 `nvram unset devpath1`  
 `nvram commit`  
 `reboot`  
+![](https://github.com/observative/D-Link_DIR-868L-A1/raw/master/images/Screenshot%20from%202018-02-17%2016-44-17.png)  
   
 4. References  
 4.1. [DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/D-Link_DIR-868L)  
