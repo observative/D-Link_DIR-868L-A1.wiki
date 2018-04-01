@@ -1,5 +1,7 @@
 The only option currently available for git server other than just a git server is Gogs. That is to say if you want a git server with a GUI and you're running and armv5 or armv7 then [Gogs](https://gogs.io/) is the answer.
   
+[Git - Setting Up the Server](https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server)  
+  
 I've updated the steps from [Setting up a GIT Server](https://devjlanza.wordpress.com/2012/08/09/setting-up-a-git-repository-on-dd-wrt-with-usb-storage/) to use DD-WRT-3.0 as it runs kernal 4.4 and my router has an armv7 processor.
 
 1. Set up an external [USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/External-USB).  
