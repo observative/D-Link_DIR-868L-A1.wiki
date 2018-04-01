@@ -1,33 +1,36 @@
-1. Software for flashing D-Link DIR-868L  
+These steps are written for Linux. Software used is available for other platforms, with quite possibly different names.  
+  
+1. Download/Install the following softwares for flashing D-Link DIR-868L  
 1.2. D-Link current OEM Firmware [DIR868LA1-REVA-FIRMWARE-X.XXX.zip](http://support.dlink.com/ProductInfo.aspx?m=DIR-868L)  
-1.3. DD-WRT Quarkysg's current [factory-to-ddwrt.bin](https://app.box.com/s/b4v1s342ef2dpd52j02lqtuzi1oiipco/folder/42086693204)  
-1.4. DD-WRT Quarykysg's current [ddwrt-webflash-dir868-880-rXXXXXXa-patched.bin](https://app.box.com/s/b4v1s342ef2dpd52j02lqtuzi1oiipco)  
-1.5. [PuTTY: a free SSH and Telnet client](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
-1.5.1. [PuTTY for Linux Mint](https://community.linuxmint.com/software/view/putty)  
+1.3. DD-WRT revA [factory-to-ddwrt.bin](https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/2018/03-26-2018-r35531/dlink-dir868l-reva/factory-to-ddwrt.bin)  
+1.4. DD-WRT revA [dir868a-webflash.bin](https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/2018/03-26-2018-r35531/dlink-dir868l-reva/dir868a-webflash.bin)  
 1.6. [tftp: Trivial File Transfer Protocol](https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol)  
-1.6.1. [tftp for Linux Mint](https://community.linuxmint.com/software/view/tftp)  
-
+  
 2. Hardware for flashing D-Link DIR-868L  
 2.1. [Arduino Uno (REV3) as USB to serial cable](https://wiki.openwrt.org/doc/hardware/port.serial.cables)  
 2.2. [Terminal software and USB Port Permissions](https://wiki.openwrt.org/doc/hardware/port.serial)  
   
-3. Flavors for flashing D-Link DIR-868L  
-3.1. [DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/D-Link_DIR-868L)  
-3.1.1. [DLink DIR-868L with optimum firmware](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=951601)  
-3.1.2. [D'link DIR-868L Optimum, Need help with flashing.](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=922535)  
-3.1.3. [Quarkysg's New Build for D-Link DIR-868L Rev A](https://www.dd-wrt.com/phpBB2/viewtopic.php?t=311166&postdays=0&postorder=asc&start=0)  
-3.2. [Tomato by Shibby](https://klseet.com/242-tomato/tomato-d-link/337-d-link-dir-868l-a1-flash-to-tomato-by-shibby)  
-3.3. [AdvancedTomato](https://advancedtomato.com/downloads/router/dir868l)  
+3. Flashing D-Link DIR-868L  
+3.1.1. [DLink DIR-868L with optimum firmware](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
+You will need a serial connection from your computer through an arduino and to the router, in order to flash the router. To open the router, you'll need to remove the rubber feet on the bottom to expose 3 screws. Then, you'll need to remove the circular sticker up top, nice and slow it's glued on with a moderate adhesive. Underneath are another 3 screws to be removed. Then you can separate the case by sliding the two halves in opposite directions. The serial connection between the two LEDs: * ***  
+![Arduino-LevelShift-DIR868 Fritzing diagram](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/Arduino/Fritzing/DIR-868L-A1_fritz.png?raw=true)  
+Connect the blue wire to the first one, the black to the 3rd (in between the cluster of 3), and the yellow to the rightmost one. Unless you have a high wattage iron, you may have difficulty with the ground (black) one.  Feel free to use any ground if necessary. The red wire does not need to be attached. Since your router is very likely to have its I/O pins working at 3.3V (TTL level voltage), you'll need a level shifter to change the level from 3.3V to your arduino/computer level (the resistor jumper board between the arduino and router). Place a jumper from ground to reset on the Arduino to passthrough the serial connection. Once the correct pins are found, just interface your level shifter with the device, and the serial port on the PC on the other side. Most common baud rates for the off-the-shelf devices are 9600, 38400 and 115200 with 8-bits data, no parity, 1-bit stop.  
+Use 115200/8/N/1, and keep trying ctrl+c on powerup. You should land at CFE> if successful.  
+Now, issue: `flash -noheader : flash1.trx`  
+Timing is critical and you may need to try a few times to get it. Set your ip static to 192.168.1.2/255.255.255.0 and tftp your firmware of choice.  
+So far, I've only tried shibby's tomato, and everything seems to work well except for 5ghz.  
+edit: flashed the stock dlink a1 firmware and still no 5ghz. I downloaded the openrg firmware (.rms file) but don't know how to flash this. Any tips would be appreciated.  
+Code:  
+`nvram unset devpath1`  
+`nvram commit`  
+`reboot`  
   
-4. HowTo flash D-Link 868L  
-4.1. [DD-WRT TFTP Flashing](https://www.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
-4.2. [Serial Console: PuTTY](https://wiki.openwrt.org/doc/hardware/port.serial)  
-4.3. [Serial Recovery: TFTP](https://www.dd-wrt.com/wiki/index.php/Serial_Recovery)  
-4.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
+4. References  
+4.1. [DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/D-Link_DIR-868L)  
+4.2. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
   
 5. DD-WRT Configuration  
 5.1. If the 5GHz can't be seen once activated, change the channel and apply settings.  
-5.2. [How to Enable a Guest Access Point]  (https://www.howtogeek.com/153827/how-to-enable-a-guest-access-point-on-your-wireless-network/)  
-  
+5.2. [How to Enable a Guest Access Point](https://www.howtogeek.com/153827/how-to-enable-a-guest-access-point-on-your-wireless-network/)  
   
 [Next --> USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
