@@ -69,6 +69,7 @@ root@host:\~/\# `reboot`
 [Debian debootstrap](https://wiki.debian.org/Debootstrap)  
 [Install Debian using debootstrap](https://www.linuxquestions.org/questions/debian-26/how-to-install-debian-using-debootstrap-4175465295/)  
 [Entware debootstrap](https://github.com/Entware-for-kernel-3x/Entware-ng-3x/wiki/Installing-Debian-chroot-environment)  
+[Bash] S99debian script with multiple external folders - [Pastebin.com](https://pastebin.com/9PLJjMms)  
 [How to Install Debian Stretch ARM in Entware](https://www.hqt.ro/how-to-install-debian-stretch-arm/)  
 [Securing Debian HowTos](https://www.debian.org/doc/manuals/securing-debian-howto/ap-chroot-ssh-env.en.html)  
   
