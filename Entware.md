@@ -21,4 +21,7 @@ NOTE: Do NAS USB setup first! You have been warned.
 4.1. # `opkg update` (click enter)  
 4.2. # `opkg upgrade` (click enter)  
   
+5. References  
+5.1. [Entware Wiki](https://github.com/Entware/Entware/wiki)  
+  
 [Next --> Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
