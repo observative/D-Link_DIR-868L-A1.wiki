@@ -72,5 +72,6 @@ root@host:\~/\# `reboot`
 [Bash] S99debian script with multiple external folders - [Pastebin.com](https://pastebin.com/9PLJjMms)  
 [How to Install Debian Stretch ARM in Entware](https://www.hqt.ro/how-to-install-debian-stretch-arm/)  
 [Securing Debian HowTos](https://www.debian.org/doc/manuals/securing-debian-howto/ap-chroot-ssh-env.en.html)  
+[Synology debian chroot](http://www.courville.org/home/synology-debian-chroot) with lots of howtos!  
   
 [Next --> Git Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
