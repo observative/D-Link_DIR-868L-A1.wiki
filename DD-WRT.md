@@ -27,6 +27,7 @@ Code: to enable 5G
 4. References  
 4.1. [DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/D-Link_DIR-868L)  
 4.2. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
+4.3. [Compiling DD-WRT](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=1106806&highlight=debian#1106806)  
   
 5. DD-WRT Configuration  
 5.1. If the 5GHz can't be seen once activated, change the channel and apply settings.  
