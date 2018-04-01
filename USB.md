@@ -1,3 +1,4 @@
+  
 1. Partition the USB drive.  
 1.1. optware ext4 2GB (label opt)  
 1.2. swap linux_swap 2GB (label swap)  
@@ -46,5 +47,8 @@
 5.2. [LUKS on Tomato/Optware/armv7](http://forums.zyxmon.org/viewtopic.php?f=5&t=5386).  
 5.3. [LUKS on OpenWRT/Optware/mipsel](https://wiki.openwrt.org/doc/howto/disk.encryption).  
 5.4. [LUKS on AusuWRT/Optware/armv7](https://github.com/RMerl/asuswrt-merlin/wiki/LUKS-Encrypted-USB-Drive-HOWTO).  
+  
+References  
+[USB Storage](https://www.dd-wrt.com/wiki/index.php/USB_storage)  
   
 [Next --> NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server)  
