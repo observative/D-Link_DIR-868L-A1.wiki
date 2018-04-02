@@ -1,4 +1,4 @@
-This is how-to install ownCloud to router. After then you'll get your own Dropbox-like service. It also provides a platform to easily view & sync your contacts, calendars and bookmarks across all your devices and enables basic editing right on the web.
+A Cloud Server allows you to easily view & sync, contacts, calendars, bookmarks, photos, files, notes and more across all your devices and enables basic editing on the web.  
   
 Using [Owncloud](https://github.com/Entware/Entware/wiki/Using-Owncloud) · Entware/Entware Wiki  
 [ownCloud](https://play.google.com/store/apps/details?id=com.owncloud.android) - Android Apps on Google Play  
