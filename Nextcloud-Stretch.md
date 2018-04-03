@@ -1,4 +1,4 @@
-How to Install Nextcloud on Debian 9 Stretch  
+[How to Install Nextcloud on Debian 9 Stretch](https://www.howtoforge.com/tutorial/install-nextcloud-server-and-client-on-debian-9/)  
   
 1. root@chroot:\~/\# `apt-get install apache2 mariadb-server -y`  
 2. root@chroot:\~/\# `systemctl start apache2`  
