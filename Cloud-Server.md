@@ -1,20 +1,9 @@
 A Cloud Server allows you to easily view & sync, contacts, calendars, bookmarks, photos, files, notes and more across all your devices and enables basic editing on the web.  
   
-Using [Owncloud](https://github.com/Entware/Entware/wiki/Using-Owncloud) · Entware/Entware Wiki  
-[ownCloud](https://play.google.com/store/apps/details?id=com.owncloud.android) - Android Apps on Google Play  
-use ownCloud and Samba at the same time - [ownCloud Forums](https://forum.owncloud.org/viewtopic.php?t=22546)  
-Sharing with ownCloud and Samba at the same time - [ownCloud Forums](https://forum.owncloud.org/viewtopic.php?f=31&t=30084)  
-[[HOW-TO] ownCloud on Router](https://www.snbforums.com/threads/how-to-owncloud-on-router.10403/)  
-[ownCloud Oauth2](https://marketplace.owncloud.com/apps/oauth2)  
-[ownNote app](https://play.google.com/store/apps/details?id=com.nowsci.ownnote)  
-[ownNote git](https://github.com/Fmstrat/ownnote)  
-[QownNotes srv](https://marketplace.owncloud.com/apps/qownnotesapi)  
-[QownNotes cli](http://www.qownnotes.org/installation#Linux)  
-  
-Misc  
 [NextCloud](https://nextcloud.com/)  
-[NextCloud App](https://play.google.com/store/apps/details?id=com.nextcloud.client)  
-[ocloud app](https://play.google.com/store/apps/details?id=com.ocloud24.android)  
-
+[Nextcloud Apps](https://apps.nextcloud.com/apps)  
+[NextCloud Android](https://play.google.com/store/apps/details?id=com.nextcloud.client)  
+[Nextcloud Server on Debian](https://www.jurisic.org/index.php?post/2017/02/11/How-to-up-Nextcloud-11-server-on-Debian-8-Jessie-in-10-min)  
+[QownNotes Client](http://www.qownnotes.org/installation#Linux)  
   
-[Next --> Surveillance Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Surveillance-Server)  
+[Next --> Surveillance Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
