@@ -23,6 +23,6 @@ NOTE: Do NAS USB setup first! You have been warned.
   
 5. References  
 5.1. [Entware Wiki](https://github.com/Entware/Entware/wiki)  
-5.2. [Compile Firmware from source using Linux Mint]https://github.com/RMerl/asuswrt-merlin/wiki/Compile-Firmware-from-source-using-Linux-Mint)  
+5.2. [Compile Firmware from source using Linux Mint](https://github.com/RMerl/asuswrt-merlin/wiki/Compile-Firmware-from-source-using-Linux-Mint)  
   
 [Next --> Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
