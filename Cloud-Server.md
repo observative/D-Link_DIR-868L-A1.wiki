@@ -33,14 +33,16 @@ Then click on the button to finish the installation. You want to get greeted wit
 `service apache2 restart`  
 Now you can access the web interface with https://[YOURIP]/nextcloud. You probably want to get a warning. SSL certificate eg from Startssl (or check LetsEncrypt).  
   
-[NextCloud](https://nextcloud.com/)  
+[NextCloud](https://nextcloud.com/) - [Nextcloud Android App](https://play.google.com/store/apps/details?id=com.nextcloud.client)  
 [Nextcloud Debian Repository](https://www.jurisic.org/index.php?post/2017/02/11/How-to-up-Nextcloud-11-server-on-Debian-8-Jessie-in-10-min)  
-[Nextcloud Android App](https://play.google.com/store/apps/details?id=com.nextcloud.client)  
 [Nextcloud Server Apis](https://apps.nextcloud.com/apps)  
 [Nextcloud Notes Api](https://github.com/nextcloud/notes)  
 [Nextcloud Notes Android App](https://play.google.com/store/apps/details?id=it.niedermann.owncloud.notes)  
 [Nextcloud QownNotes Api](https://apps.nextcloud.com/apps/qownnotesapi)  
 [Nextcloud QownNotes Cli](http://www.qownnotes.org)  
-[Passman](https://passman.cc/)  
+[Passman](https://passman.cc/) - [Passman Android App](https://play.google.com/store/apps/details?id=es.wolfi.app.passman.alpha)  
+[Passman Github](https://github.com/nextcloud/passman) - [Passman Installation](https://github.com/nextcloud/passman/wiki/Installation)  
+[Nextcloud Mail](https://github.com/nextcloud/mail#readme)  
+[Nextcloud Talk](https://nextcloud.com/talk/)  
   
 [Next --> GIT Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
