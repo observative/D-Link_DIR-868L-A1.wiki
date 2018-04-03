@@ -12,7 +12,7 @@ Below is an outline of how I flashed and upgraded my router to do much more than
 3. [NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server)  
 4. [Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware)  
 5. [Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
-6. [NextCloud](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NextCloud)  
+6. [Cloud Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Cloud-Server)  
 7. [GIT Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
 8. [Plex Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex-Server)  
 9. [Surveillance Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Surveillance-Server)  
