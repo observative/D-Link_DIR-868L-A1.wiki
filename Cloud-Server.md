@@ -6,4 +6,4 @@ A Cloud Server allows you to easily view & sync, contacts, calendars, bookmarks,
 [Nextcloud Server on Debian](https://www.jurisic.org/index.php?post/2017/02/11/How-to-up-Nextcloud-11-server-on-Debian-8-Jessie-in-10-min)  
 [QownNotes Client](http://www.qownnotes.org/installation#Linux)  
   
-[Next --> Surveillance Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
+[Next --> GIT Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
