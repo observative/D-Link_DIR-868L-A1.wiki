@@ -13,7 +13,7 @@ NOTE: Do NAS USB setup first! You have been warned.
     `/opt/etc/init.d/rc.unslung start` (click "Save Startup")    
 2.2. Reboot the router from Administration-->Management.  
     
-3. You are now ready to install any Entware packages you want. View [Package List](http://bin.entware.net/mipselsf-k3.4/Packages.html)  
+3. You are now ready to install any Entware packages you want. View [Package List](http://bin.entware.net/armv7sf-k3.2/Packages.html)  
 3.1. # `opkg update` (click enter)  
 3.2. # `opkg install (name of package)` (click enter)  
   
