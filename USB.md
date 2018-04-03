@@ -1,10 +1,10 @@
   
-1. Partition the USB drive.  
-1.1. optware ext4 2GB (label opt)  
-1.2. swap linux_swap 2GB (label swap)  
-1.3. data ext4 remainder-12GB (label data)  
-1.4. media ext4 10GB (label media)  
-1.5. jffs ext4 2GB (label jffs)  
+1. Partition the USB drive. (WD 4TB recommended)  
+1.1. optware ext4 100GB (label _blank_) OS stuff goes here. DON'T LABEL THIS PARTITION!  
+1.2. swap linux_swap 2GB (label swap) Increase RAM.  
+1.3. data ext4 remainder-12GB (label data) File storage.  
+1.4. media ext4 10GB (label media) Buffer for movie streaming.  
+1.5. jffs ext4 2GB (label jffs) Router configuration storage.  
   
 2. Attach the external USB drive to the Router.  
 2.1. Open the router's web page and navigate to Services-->USB  
