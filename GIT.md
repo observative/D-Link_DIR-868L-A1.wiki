@@ -17,4 +17,4 @@ It appears the only viable option currently available for git server other than 
 6. Configure gogs.  
 7. Create and push the first repository.  
   
-[Next --> Plex Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex-Server)  
+[Next --> Plex](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex)  
