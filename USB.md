@@ -51,4 +51,4 @@
 References  
 [USB Storage](https://www.dd-wrt.com/wiki/index.php/USB_storage)  
   
-[Next --> NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server)  
+[Next --> NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS)  
