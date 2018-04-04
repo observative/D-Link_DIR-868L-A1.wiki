@@ -9,7 +9,7 @@ Below is an outline of how I flashed and upgraded my router to do much more than
   
 1. [DD-WRT](https://github.com/observative/D-Link_DIR-868L-A1/wiki/DD-WRT)  
 2. [USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
-3. [NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS-Server)  
+3. [NAS](https://github.com/observative/D-Link_DIR-868L-A1/wiki/NAS)  
 4. [Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware)  
 5. [Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
 6. [Nextcloud](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Nextcloud)  
