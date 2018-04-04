@@ -1,6 +1,6 @@
 This page needs some work...  
   
-1. Make sure your [External USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/External-USB) is connected to the router.  
+1. Make sure your [USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB) is connected to the router.  
 2. [Creating a DD-WRT NAS](https://www.bestbackups.com/dd-wrt-nas/)  
 2.1. Navigate to the ‘NAS’ tab.  
 2.2. Enable 'SAMBA', enter a Server String (a name to identify the device by), and add your Workgroup.  
