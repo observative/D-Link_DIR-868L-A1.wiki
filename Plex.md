@@ -24,9 +24,9 @@ root@chroot:\/etc/init.d\# `chmod +x /etc/init.d/plexmediaserver`
 9. Exit Debian  
 root@chroot:\/etc/init.d\# `exit`  
 10. Add Plex to chrooted services list  
-root@host:\~/\# `echo "" >>/opt/etc/chroot-services.list`  
-root@host:\~/\# `echo "plexmediaserver" >>/opt/etc/chroot-services.list`  
-root@host:\~/\# `chmod 755 /opt/etc/chroot-services.list`  
+root@host:\~/\# `echo "" >>/opt/debian/chroot-services.list`  
+root@host:\~/\# `echo "plexmediaserver" >>/opt/debian/chroot-services.list`  
+root@host:\~/\# `chmod 755 /opt/debian/chroot-services.list`  
 11. Start Plex from outside debian together with mounted external folder  
 root@host:\~/\# `debian restart`  
 12. Wait about 30 seconds then go to default router ip address and port :32400/web, like `http://192.168.1.1:32400/web` or `https://www.yourdomain.com:32400/web`  
