@@ -41,4 +41,4 @@ Now you can access the web interface with https://[YOURIP]/nextcloud. You probab
 [Mail](https://github.com/nextcloud/mail#readme): [Server](https://apps.nextcloud.com/apps/mail), [Desktop](https://localhost/nextcloud), [Android]()  
 [Nextcloud Talk](https://nextcloud.com/talk/): [Server](), [Desktop](), [Android]()  
   
-[Next --> GIT Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
+[Next --> GIT](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT)  
