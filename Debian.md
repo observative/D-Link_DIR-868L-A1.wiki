@@ -74,4 +74,4 @@ root@host:\~/\# `reboot`
 [Securing Debian HowTos](https://www.debian.org/doc/manuals/securing-debian-howto/ap-chroot-ssh-env.en.html)  
 [Synology debian chroot](http://www.courville.org/home/synology-debian-chroot) with lots of howtos!  
   
-[Next --> Cloud Server](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Cloud-Server)  
+[Next --> Nextcloud](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Nextcloud)  
