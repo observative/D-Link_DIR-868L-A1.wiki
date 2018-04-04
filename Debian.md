@@ -14,7 +14,7 @@ Commands run from inside Debian begin with 'root@chroot'.
 2. Configure debian  
 Upon boot entware will start debian services.  
 2.1. root@host:\~/\# `ln -s /opt/etc/init.d/S99debian /opt/bin/debian` Link S99debian to bin.  
-2.2. root@host::\~/\# `touch /opt/debian/chroot-services.list`  
+2.2. root@host::\~/\# `touch /opt/etc/chroot-services.list`  
 2.3. root@host:\~/\# `debian stop` We need to stop debian services to configuring debian.  
 2.4. root@host:\~/\# `start-debian` Enter the chroot shell.  
 2.5. root@chroot:\~/\# `passwd` Enter a password for the chroot.  
