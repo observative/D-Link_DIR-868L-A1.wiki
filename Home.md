@@ -13,9 +13,9 @@ Below is an outline of how I flashed and upgraded my router to do much more than
 4. [Entware](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Entware)  
 5. [Debian](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Debian)  
 6. [Nextcloud](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Nextcloud)  
-7. [GIT](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT-Server)  
-8. [Plex](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex-Server)  
-9. [Surveillance](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Surveillance-Server)  
+7. [GIT](https://github.com/observative/D-Link_DIR-868L-A1/wiki/GIT)  
+8. [Plex](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Plex)  
+9. [Surveillance](https://github.com/observative/D-Link_DIR-868L-A1/wiki/Surveillance)  
 10. [VNC](https://github.com/observative/D-Link_DIR-868L-A1/wiki/VNC)  
   
 [Get Started -->](https://github.com/observative/D-Link_DIR-868L-A1/wiki/DD-WRT)  
