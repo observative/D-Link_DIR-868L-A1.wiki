@@ -32,6 +32,9 @@ root@chroot:\~/\# `a2enmod ssl`
 root@chroot:\~/\# `a2ensite default-ssl`  
 root@chroot:\~/\# `service apache2 restart`  
 Now you can access the web interface with https://[YOURIP]/nextcloud. You probably want to get a warning. SSL certificate eg from Startssl (or check LetsEncrypt).  
+12. root@host:\~/\# `echo 'service_file_name' > /opt/debian/chroot-services.list` Add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list.  
+- service mysql start  
+- service apache2 start  
   
 [How to Install Nextcloud on Debian 9 Stretch](https://www.howtoforge.com/tutorial/install-nextcloud-server-and-client-on-debian-9/)  
 1. root@chroot:\~/\# `apt-get install apache2 mariadb-server -y`  
@@ -73,7 +76,10 @@ Now you can access the web interface with https://[YOURIP]/nextcloud. You probab
 23. root@chroot:\~/\# `ufw enable`  
 24. root@chroot:\~/\# `ufw allow 80`  
 25. root@chroot:\~/\# `ufw allow 22`  
-    
+26. root@host:\~/\# `echo 'service_file_name' > /opt/debian/chroot-services.list` Add new service names from /opt/debian/etc/init.d/ to /opt/debian/chroot-services.list.  
+- service mysql start  
+- service apache2 start  
+  
 **References**  
 [Nextcloud](https://nextcloud.com): [Server](https://www.jurisic.org/index.php?post/2017/02/11/How-to-up-Nextcloud-11-server-on-Debian-8-Jessie-in-10-min), [Desktop](https://nextcloud.com/), [Android](https://play.google.com/store/apps/details?id=com.nextcloud.client), [Docs](https://nextcloud.com/support/)  
 [Nextcloud Applications](https://apps.nextcloud.com/apps):  
