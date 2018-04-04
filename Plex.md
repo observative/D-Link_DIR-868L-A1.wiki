@@ -7,7 +7,7 @@ root@chroot:\~/\# `apt update && apt upgrade -y`
 root@chroot:\~/\# `apt install wget zip bzip2 libexpat1 -y`  
 4. Download and install Plex Media Server  
 root@chroot:\~/\# `mkdir -p /apps && cd /apps`  
-root@chroot:\~/\# `wget -c -O PlexMediaServer-0.9.16.6.1993-5089475.tar.bz2 http://goo.gl/ZzmVmO`  
+root@chroot:\~/\# `wget -c -O PlexMediaServer-0.9.16.6.1993-5089475.tar.bz2 http://files.hqt.ro/plex/PlexMediaServer-0.9.16.6.1993-5089475.tar.bz2`  
 root@chroot:\~/\# `bzip2 -cd PlexMediaServer-0.9.16.6.1993-5089475.tar.bz2 | tar -xv`  
 root@chroot:\~/\# `mv ./PlexMediaServer-0.9.16.6.1993-5089475 ./plex && rm ./PlexMediaServer-0.9.16.6.1993-5089475.tar.bz2`  
 5. Fix library path and start script  
