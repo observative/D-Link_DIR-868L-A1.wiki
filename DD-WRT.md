@@ -4,8 +4,8 @@ These steps are written for Linux. Software used is available for other platform
 1.2. Download D-Link current OEM Firmware [DIR868LA1-REVA-FIRMWARE-X.XXX.zip](http://support.dlink.com/ProductInfo.aspx?m=DIR-868L)  
 1.3. Download DD-WRT revA [factory-to-ddwrt.bin](https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/2018/03-26-2018-r35531/dlink-dir868l-reva/factory-to-ddwrt.bin)  
 1.4. Download DD-WRT revA [dir868a-webflash.bin](https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/2018/03-26-2018-r35531/dlink-dir868l-reva/dir868a-webflash.bin)  
-1.6. Install Tftp: [How To Install, Configure and Run Linux Tftp Client](https://www.poftut.com/install-configure-run-linux-tftp-client/)  
-1.7. Install PuTTY: `sudo apt-get install putty`  
+1.5. [Install Tftp](https://www.poftut.com/install-configure-run-linux-tftp-client/): `sudo apt-get install tftp`  
+1.6. [Install PuTTY](https://www.linuxhelp.com/how-to-install-putty-0-67-on-linux-mint-18-3/): `sudo apt-get install putty`  
   
 2. [Router Preparation](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
 2.1. To open the router, you'll need to remove the rubber feet on the bottom to expose 3 screws.  
@@ -25,15 +25,31 @@ You will need a serial adapter from your computer to the router in order to flas
 3.3. Once the correct pins are identified, connect your level shifter(adapter wires) with the router pins, and the other side of the serial adapter to the usb port on the PC.  
   
 4. Flashing the Router  
-[Recover From A Bad Flash](https://wiki.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
 [Terminal software and USB Port Permissions](https://wiki.openwrt.org/doc/hardware/port.serial)  
 [USB to Serial - Port and Permissions](https://forums.linuxmint.com/viewtopic.php?t=135914)  
+[Recover From A Bad Flash](https://wiki.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
 [Serial Recovery](https://wiki.dd-wrt.com/wiki/index.php/Serial_Recovery)  
 [TFTP Flash](https://wiki.dd-wrt.com/wiki/index.php/TFTP_flash#Linux_2)  
 [Flashing DLink DIR-868L with optimum firmware](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
-Use 115200/8/N/1, and keep trying ctrl+c on powerup. You should land at CFE> if successful.  
+4.1. First you need to determine the USB port your adapter is connected to on your PC.  
+Open a terminal with the adapter unplugged, and enter the following command: `lsusb`  
+Now plug in the adapter and run the command again. The adapter should now be listed. Make note of the "Bus" number and the "Device" number, you will need it for PuTTY settings.  
+![Linux lsusb command](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/images/20180620_DD-WRT_lsusb-command.png?raw=true)  
+4.2. Open PuTTY and enter the following settings for a new session, use 115200/8/N/1 and change the "serial line" to the "Bus number" you obtained in step 4.1:  
+![Linux lsusb command](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/images/20180620_DD-WRT_PuTTY-session-settings.png?raw=true)  
+4.3. Save the PuTTY session:  
+![Linux lsusb command](https://github.com/observative/D-Link_DIR-868L-A1/blob/master/images/20180620_DD-WRT_PuTTY-session-save.png?raw=true)  
+Leave PuTTY open and continue to the next step.  
+4.4. Next the Ethernet connection needs to be made. Plug an Ethernet cable from the PC to port 1 on the router, and set the PC's ethernet address to the following:  
+`Static IP: 192.168.0.2`  
+`Submask: 255.255.255.0`  
+`Gateway: 192.168.0.1`  
+4.5. Open and terminal and change directory to where you downloaded the router firmware to. Enter the following commands one line at a time:  
+`` 
+and tftp your firmware of choice.  
+Press and hold ctrl+c while simultaneously powering up the router. You should land at CFE> if successful.  
 Now, issue: `flash -noheader : flash1.trx`  
-Timing is critical and you may need to try a few times to get it. Set your ip static to 192.168.1.2/255.255.255.0 and tftp your firmware of choice.  
+Timing is critical and you may need to try a few times to get it. 
 Code: to enable 5G  
 `nvram unset devpath1`  
 `nvram commit`  
