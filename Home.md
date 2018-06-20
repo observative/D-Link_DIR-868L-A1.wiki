@@ -1,7 +1,8 @@
 Welcome to the D-Link_DIR-868L-A1 wiki!  
 DISCLAIMER: I am not responsible for anything that happens if you chose to follow this wiki guide. If you do follow this guide you do so at you and your equipments own risk.  
   
-This is a work in progress until this message is removed.  
+The DD-WRT firmware can use user/pass logon or only allows connections from clients whose public keys are manually entered via the web interface. Multiple keys can be entered by placing them on separate lines.
+If you want to use user/password to login using SSH use user "root" with the password you set in the web interface.  
   
 In order to flash the router you need a serial connection to it. This is not standard and requires soldering three wires to JP1 inside the router. This works for both the D-Link and Optimum REV A.  
   
