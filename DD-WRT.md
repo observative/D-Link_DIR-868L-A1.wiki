@@ -6,8 +6,6 @@ These steps are written for Linux. Software used is available for other platform
 1.4. Download DD-WRT revA [dir868a-webflash.bin](https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/2018/03-26-2018-r35531/dlink-dir868l-reva/dir868a-webflash.bin)  
 1.6. Install Tftp: [How To Install, Configure and Run Linux Tftp Client](https://www.poftut.com/install-configure-run-linux-tftp-client/)  
 1.7. Install PuTTY: `sudo apt-get install putty`  
-1.8. [Terminal software and USB Port Permissions](https://wiki.openwrt.org/doc/hardware/port.serial)  
-1.9. [USB to Serial - Port and Permissions](https://forums.linuxmint.com/viewtopic.php?t=135914)  
   
 2. [Router Preparation](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
 2.1. To open the router, you'll need to remove the rubber feet on the bottom to expose 3 screws.  
@@ -27,10 +25,12 @@ You will need a serial adapter from your computer to the router in order to flas
 3.3. Once the correct pins are identified, connect your level shifter(adapter wires) with the router pins, and the other side of the serial adapter to the usb port on the PC.  
   
 4. Flashing the Router  
-4.1. [Recover From A Bad Flash](https://wiki.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
-4.2. [Serial Recovery](https://wiki.dd-wrt.com/wiki/index.php/Serial_Recovery)  
-4.3. [TFTP Flash](https://wiki.dd-wrt.com/wiki/index.php/TFTP_flash#Linux_2)  
-4.4. [Flashing DLink DIR-868L with optimum firmware](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
+[Recover From A Bad Flash](https://wiki.dd-wrt.com/wiki/index.php/Recover_from_a_Bad_Flash#Recovering_with_TFTP)  
+[Terminal software and USB Port Permissions](https://wiki.openwrt.org/doc/hardware/port.serial)  
+[USB to Serial - Port and Permissions](https://forums.linuxmint.com/viewtopic.php?t=135914)  
+[Serial Recovery](https://wiki.dd-wrt.com/wiki/index.php/Serial_Recovery)  
+[TFTP Flash](https://wiki.dd-wrt.com/wiki/index.php/TFTP_flash#Linux_2)  
+[Flashing DLink DIR-868L with optimum firmware](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=974411#974411)  
 Use 115200/8/N/1, and keep trying ctrl+c on powerup. You should land at CFE> if successful.  
 Now, issue: `flash -noheader : flash1.trx`  
 Timing is critical and you may need to try a few times to get it. Set your ip static to 192.168.1.2/255.255.255.0 and tftp your firmware of choice.  
