@@ -81,5 +81,7 @@ The router will launch its new firmware. Let it boot: 2 ~ 3 times.
 5.3. [DD-WRT Wiki](https://www.dd-wrt.com/wiki/index.php/D-Link_DIR-868L)  
 5.4. [CFE [OpenWrt Wiki]](https://wiki.openwrt.org/doc/techref/bootloader/cfe)  
 5.5. [Compiling DD-WRT](https://www.dd-wrt.com/phpBB2/viewtopic.php?p=1106806&highlight=debian#1106806)  
+5.6 [How to install PuTTY 0.67 on Linux Mint 18.3](https://www.linuxhelp.com/how-to-install-putty-0-67-on-linux-mint-18-3/)  
+5.7 [TFTP flash - DD-WRT Wiki](https://wiki.dd-wrt.com/wiki/index.php/TFTP_flash)  
   
 [Next --> USB](https://github.com/observative/D-Link_DIR-868L-A1/wiki/USB)  
