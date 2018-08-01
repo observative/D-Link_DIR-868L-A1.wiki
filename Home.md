@@ -20,3 +20,6 @@ Below is an outline of how I flashed and upgraded my router to do much more than
 10. [VNC](https://github.com/observative/D-Link_DIR-868L-A1/wiki/VNC)  
   
 [Get Started -->](https://github.com/observative/D-Link_DIR-868L-A1/wiki/DD-WRT)  
+  
+References:  
+[DD-WRT 101 – The Most In-Depth DD-WRT Guide](https://www.bestvpn.com/guides/dd-wrt/)  
